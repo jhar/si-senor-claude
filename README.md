@@ -89,3 +89,7 @@ Plain Node and one web page, with no dependencies and no build step.
 npm test          # tests the engine, the questions and the running app
 npm run simulate  # plays pretend learners to show how fast it finds their level
 ```
+
+## License
+
+[MIT](LICENSE)
