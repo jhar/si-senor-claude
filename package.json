@@ -1,0 +1,14 @@
+{
+  "name": "si-senor-claude",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A local, adaptive quiz for learning to read Spanish, with questions written by your own Claude account.",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test --test-concurrency=1 \"test/*.test.js\"",
+    "simulate": "node tools/simulate.js"
+  },
+  "engines": {
+    "node": ">=24"
+  }
+}

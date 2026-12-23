@@ -1,0 +1,4471 @@
+[
+ {
+  "id": "perro-1",
+  "strand": "vocab",
+  "concept": "perro",
+  "label": "perro",
+  "d": 3,
+  "ask": {
+   "es": "¿Qué significa «perro» aquí?",
+   "en": "What does “perro” mean here?"
+  },
+  "text": "El **perro** duerme en el sofá.",
+  "gloss": "The dog sleeps on the sofa.",
+  "optLang": "en",
+  "options": [
+   {
+    "text": "dog",
+    "ok": true,
+    "es": "Un perro es el animal doméstico que ladra.",
+    "en": "“Perro” is a dog, the pet that barks."
+   },
+   {
+    "text": "cat",
+    "es": "Gato es el animal que maúlla.",
+    "en": "Cat is “gato”."
+   },
+   {
+    "text": "bird",
+    "es": "Un ave pequeña es un pájaro.",
+    "en": "Bird is “pájaro”."
+   },
+   {
+    "text": "baby",
+    "es": "Un niño muy pequeño es un bebé.",
+    "en": "Baby is “bebé”."
+   }
+  ],
+  "say": [
+   "perro"
+  ],
+  "source": "starter"
+ },
+ {
+  "id": "ayer-1",
+  "strand": "vocab",
+  "concept": "ayer",
+  "label": "ayer",
+  "d": 7,
+  "ask": {
+   "es": "¿Qué significa «ayer» aquí?",
+   "en": "What does “ayer” mean here?"
+  },
+  "text": "**Ayer** comí con mi hermana.",
+  "gloss": "Yesterday I ate with my sister.",
+  "optLang": "en",
+  "options": [
+   {
+    "text": "yesterday",
+    "ok": true,
+    "es": "«Ayer» es el día antes de hoy. El verbo «comí» también está en pasado.",
+    "en": "“Ayer” is the day before today. The verb “comí” is in the past too."
+   },
+   {
+    "text": "tomorrow",
+    "es": "El día después de hoy es «mañana».",
+    "en": "Tomorrow is “mañana”."
+   },
+   {
+    "text": "today",
+    "es": "El día presente es «hoy».",
+    "en": "Today is “hoy”."
+   },
+   {
+    "text": "always",
+    "es": "Para «en todo momento» se dice «siempre».",
+    "en": "Always is “siempre”."
+   }
+  ],
+  "say": [
+   "ayer"
+  ],
+  "source": "starter"
+ },
+ {
+  "id": "llave-1",
+  "strand": "vocab",
+  "concept": "llave",
+  "label": "la llave",
+  "d": 11,
+  "ask": {
+   "es": "¿Qué significa «la llave» aquí?",
+   "en": "What does “la llave” mean here?"
+  },
+  "text": "No puedo entrar: perdí la **llave**.",
+  "gloss": "I can’t get in: I lost the key.",
+  "optLang": "en",
+  "options": [
+   {
+    "text": "key",
+    "ok": true,
+    "es": "La llave abre la puerta. Por eso la persona no puede entrar.",
+    "en": "A “llave” opens the door, which is why the person can’t get in."
+   },
+   {
+    "text": "ticket",
+    "es": "Un papel para entrar a un evento es un boleto o una entrada.",
+    "en": "A ticket is “boleto” or “entrada”."
+   },
+   {
+    "text": "wallet",
+    "es": "El dinero se guarda en la cartera.",
+    "en": "Wallet is “cartera”."
+   },
+   {
+    "text": "address",
+    "es": "El lugar donde vives es la dirección.",
+    "en": "Address is “dirección”."
+   }
+  ],
+  "say": [
+   "llave"
+  ],
+  "source": "starter"
+ },
+ {
+  "id": "cocina-1",
+  "strand": "vocab",
+  "concept": "cocina",
+  "label": "la cocina",
+  "d": 14,
+  "ask": {
+   "es": "¿Qué significa «la cocina» aquí?",
+   "en": "What does “la cocina” mean here?"
+  },
+  "text": "Mi padre está en la **cocina** preparando la cena.",
+  "gloss": "My father is in the kitchen making dinner.",
+  "optLang": "en",
+  "options": [
+   {
+    "text": "kitchen",
+    "ok": true,
+    "es": "La cocina es el cuarto donde se prepara la comida.",
+    "en": "The “cocina” is the room where food is made."
+   },
+   {
+    "text": "cooking pot",
+    "es": "El recipiente para cocinar es la olla.",
+    "en": "A cooking pot is “olla”."
+   },
+   {
+    "text": "dining room",
+    "es": "El cuarto donde se come es el comedor.",
+    "en": "The dining room is “comedor”."
+   },
+   {
+    "text": "cookie",
+    "es": "Una cookie es una galleta. Se parece, pero no tiene relación.",
+    "en": "A cookie is “galleta”. The words only look alike."
+   }
+  ],
+  "say": [
+   "cocina"
+  ],
+  "source": "starter"
+ },
+ {
+  "id": "barato-1",
+  "strand": "vocab",
+  "concept": "barato",
+  "label": "barato",
+  "d": 17,
+  "ask": {
+   "es": "¿Qué significa «barato» aquí?",
+   "en": "What does “barato” mean here?"
+  },
+  "text": "Este restaurante es bueno y **barato**.",
+  "gloss": "This restaurant is good and cheap.",
+  "optLang": "en",
+  "options": [
+   {
+    "text": "cheap",
+    "ok": true,
+    "es": "Barato significa que cuesta poco. Lo contrario es «caro».",
+    "en": "“Barato” means it costs little. The opposite is “caro”."
+   },
+   {
+    "text": "crowded",
+    "es": "Si hay mucha gente, está lleno.",
+    "en": "Crowded is “lleno”."
+   },
+   {
+    "text": "nearby",
+    "es": "Si está a poca distancia, está cerca.",
+    "en": "Nearby is “cerca”."
+   },
+   {
+    "text": "quiet",
+    "es": "Un lugar sin ruido es tranquilo.",
+    "en": "Quiet is “tranquilo”."
+   }
+  ],
+  "say": [
+   "barato"
+  ],
+  "source": "starter"
+ },
+ {
+  "id": "olvidar-1",
+  "strand": "vocab",
+  "concept": "olvidar",
+  "label": "olvidar",
+  "d": 21,
+  "ask": {
+   "es": "¿Qué significa «olvidar» aquí?",
+   "en": "What does “olvidar” mean here?"
+  },
+  "text": "Siempre **olvido** los nombres de la gente.",
+  "gloss": "I always forget people’s names.",
+  "optLang": "en",
+  "options": [
+   {
+    "text": "forget",
+    "ok": true,
+    "es": "Olvidar es no recordar algo.",
+    "en": "“Olvidar” is to not remember something."
+   },
+   {
+    "text": "confuse",
+    "es": "Mezclar una cosa con otra es confundir.",
+    "en": "To mix things up is “confundir”."
+   },
+   {
+    "text": "remember",
+    "es": "Es lo contrario: recordar.",
+    "en": "That is the opposite, “recordar”."
+   },
+   {
+    "text": "avoid",
+    "es": "No querer hacer algo es evitar.",
+    "en": "Avoid is “evitar”."
+   }
+  ],
+  "say": [
+   "olvidar"
+  ],
+  "source": "starter"
+ },
+ {
+  "id": "embarazada-1",
+  "strand": "vocab",
+  "concept": "embarazada",
+  "label": "embarazada",
+  "d": 24,
+  "ask": {
+   "es": "¿Qué significa «embarazada» aquí?",
+   "en": "What does “embarazada” mean here?"
+  },
+  "text": "Mi prima está **embarazada**.",
+  "gloss": "My cousin is pregnant.",
+  "optLang": "en",
+  "options": [
+   {
+    "text": "pregnant",
+    "ok": true,
+    "es": "Una mujer embarazada va a tener un bebé. Es un falso amigo clásico.",
+    "en": "She is going to have a baby. This is a classic false friend."
+   },
+   {
+    "text": "embarrassed",
+    "es": "Se parece al inglés, pero eso es «avergonzada».",
+    "en": "It looks like the English word, but that is “avergonzada”."
+   },
+   {
+    "text": "in a hurry",
+    "es": "Eso se dice «tiene prisa».",
+    "en": "That would be “tiene prisa”."
+   },
+   {
+    "text": "engaged",
+    "es": "Una persona que se va a casar está comprometida.",
+    "en": "Engaged is “comprometida”."
+   }
+  ],
+  "say": [
+   "embarazada"
+  ],
+  "source": "starter"
+ },
+ {
+  "id": "desarrollo-1",
+  "strand": "vocab",
+  "concept": "desarrollo",
+  "label": "el desarrollo",
+  "d": 28,
+  "ask": {
+   "es": "¿Qué significa «el desarrollo» aquí?",
+   "en": "What does “el desarrollo” mean here?"
+  },
+  "text": "El **desarrollo** de la aplicación tardó dos años.",
+  "gloss": "The development of the app took two years.",
+  "optLang": "en",
+  "options": [
+   {
+    "text": "development",
+    "ok": true,
+    "es": "Desarrollo es el proceso de crear algo o hacerlo crecer.",
+    "en": "It is the process of building something or making it grow."
+   },
+   {
+    "text": "launch",
+    "es": "El momento de presentarla al público es el lanzamiento.",
+    "en": "Launch is “lanzamiento”."
+   },
+   {
+    "text": "failure",
+    "es": "Cuando algo sale mal es un fracaso.",
+    "en": "Failure is “fracaso”."
+   },
+   {
+    "text": "design",
+    "es": "La planificación de su forma es el diseño.",
+    "en": "Design is “diseño”."
+   }
+  ],
+  "say": [
+   "desarrollo"
+  ],
+  "source": "starter"
+ },
+ {
+  "id": "madrugar-1",
+  "strand": "vocab",
+  "concept": "madrugar",
+  "label": "madrugar",
+  "d": 31,
+  "ask": {
+   "es": "¿Qué significa «madrugar» aquí?",
+   "en": "What does “madrugar” mean here?"
+  },
+  "text": "Mañana tengo que **madrugar** para tomar el avión.",
+  "gloss": "Tomorrow I have to get up very early to catch the plane.",
+  "optLang": "en",
+  "options": [
+   {
+    "text": "get up very early",
+    "ok": true,
+    "es": "Madrugar es levantarse muy temprano. Viene de «madrugada».",
+    "en": "“Madrugar” is to get up very early. It comes from “madrugada”, the small hours."
+   },
+   {
+    "text": "stay up all night",
+    "es": "No dormir en toda la noche es trasnochar.",
+    "en": "Staying up all night is “trasnochar”."
+   },
+   {
+    "text": "pack a suitcase",
+    "es": "Preparar el equipaje es hacer la maleta.",
+    "en": "That is “hacer la maleta”."
+   },
+   {
+    "text": "hurry up a lot",
+    "es": "Ir más rápido es apurarse o darse prisa.",
+    "en": "To hurry is “apurarse” or “darse prisa”."
+   }
+  ],
+  "say": [
+   "madrugar"
+  ],
+  "source": "starter"
+ },
+ {
+  "id": "asistir-1",
+  "strand": "vocab",
+  "concept": "asistir",
+  "label": "asistir",
+  "d": 33,
+  "ask": {
+   "es": "¿Qué significa «asistir» aquí?",
+   "en": "What does “asistir” mean here?"
+  },
+  "text": "Más de cien personas **asistieron** a la reunión.",
+  "gloss": "More than a hundred people attended the meeting.",
+  "optLang": "en",
+  "options": [
+   {
+    "text": "attended",
+    "ok": true,
+    "es": "«Asistir a» algo es estar presente. Es un falso amigo.",
+    "en": "“Asistir a” means to be present at something. It is a false friend."
+   },
+   {
+    "text": "assisted",
+    "es": "Dar ayuda es «ayudar», aunque se parezca al inglés.",
+    "en": "To assist is usually “ayudar”, even though the words look alike."
+   },
+   {
+    "text": "cancelled",
+    "es": "Decir que no habrá reunión es cancelar.",
+    "en": "To cancel is “cancelar”."
+   },
+   {
+    "text": "organized",
+    "es": "Preparar la reunión es organizar.",
+    "en": "To organize is “organizar”."
+   }
+  ],
+  "say": [
+   "asistir"
+  ],
+  "source": "starter"
+ },
+ {
+  "id": "quejarse-1",
+  "strand": "vocab",
+  "concept": "quejarse",
+  "label": "quejarse",
+  "d": 36,
+  "ask": {
+   "es": "¿Qué significa «quejarse» aquí?",
+   "en": "What does “quejarse” mean here?"
+  },
+  "text": "Los vecinos **se quejan** del ruido todas las noches.",
+  "gloss": "The neighbors complain about the noise every night.",
+  "optLang": "en",
+  "options": [
+   {
+    "text": "complain",
+    "ok": true,
+    "es": "Quejarse de algo es decir que te molesta.",
+    "en": "“Quejarse de” is to say that something bothers you."
+   },
+   {
+    "text": "laugh",
+    "es": "Mostrar alegría con la risa es reírse.",
+    "en": "To laugh is “reírse”."
+   },
+   {
+    "text": "wake up",
+    "es": "Dejar de dormir es despertarse.",
+    "en": "To wake up is “despertarse”."
+   },
+   {
+    "text": "get used",
+    "es": "Adaptarse a algo es acostumbrarse.",
+    "en": "To get used to something is “acostumbrarse”."
+   }
+  ],
+  "say": [
+   "quejarse"
+  ],
+  "source": "starter"
+ },
+ {
+  "id": "actualmente-1",
+  "strand": "vocab",
+  "concept": "actualmente",
+  "label": "actualmente",
+  "d": 38,
+  "ask": {
+   "es": "¿Qué significa «actualmente» aquí?",
+   "en": "What does “actualmente” mean here?"
+  },
+  "text": "**Actualmente** vive en Bogotá con su familia.",
+  "gloss": "He currently lives in Bogotá with his family.",
+  "optLang": "en",
+  "options": [
+   {
+    "text": "currently",
+    "ok": true,
+    "es": "Actualmente quiere decir «ahora, en este momento».",
+    "en": "It means now, at the present time."
+   },
+   {
+    "text": "actually",
+    "es": "Falso amigo. Eso es «en realidad» o «de hecho».",
+    "en": "A false friend. That is “en realidad” or “de hecho”."
+   },
+   {
+    "text": "eventually",
+    "es": "Lo que pasa después de un tiempo pasa «al final» o «con el tiempo».",
+    "en": "Eventually is “al final” or “con el tiempo”."
+   },
+   {
+    "text": "probably",
+    "es": "Lo que puede ser verdad es «probablemente».",
+    "en": "Probably is “probablemente”."
+   }
+  ],
+  "say": [
+   "actualmente"
+  ],
+  "source": "starter"
+ },
+ {
+  "id": "conseguir-1",
+  "strand": "vocab",
+  "concept": "conseguir",
+  "label": "conseguir",
+  "d": 40,
+  "ask": {
+   "es": "¿Qué significa «conseguir» aquí?",
+   "en": "What does “conseguir” mean here?"
+  },
+  "text": "Después de meses, por fin **consiguió** trabajo.",
+  "gloss": "After months, he finally got a job.",
+  "optLang": "en",
+  "options": [
+   {
+    "text": "got, obtained",
+    "ok": true,
+    "es": "Conseguir es obtener algo, a menudo con esfuerzo.",
+    "en": "“Conseguir” is to obtain something, often with effort."
+   },
+   {
+    "text": "continued with",
+    "es": "Continuar haciendo algo es seguir. Suena parecido.",
+    "en": "To continue is “seguir”, which sounds similar."
+   },
+   {
+    "text": "lost, gave up",
+    "es": "Quedarse sin algo es perder.",
+    "en": "To lose is “perder”."
+   },
+   {
+    "text": "looked for",
+    "es": "Tratar de encontrar algo es buscar.",
+    "en": "To look for is “buscar”."
+   }
+  ],
+  "say": [
+   "conseguir"
+  ],
+  "source": "starter"
+ },
+ {
+  "id": "apenas-1",
+  "strand": "vocab",
+  "concept": "apenas",
+  "label": "apenas",
+  "d": 42,
+  "ask": {
+   "es": "¿Qué significa «apenas» aquí?",
+   "en": "What does “apenas” mean here?"
+  },
+  "text": "Había tanto ruido que **apenas** podía oírte.",
+  "gloss": "There was so much noise that I could barely hear you.",
+  "optLang": "en",
+  "options": [
+   {
+    "text": "barely",
+    "ok": true,
+    "es": "Aquí «apenas» significa «casi no». En México también puede ser «hace muy poco».",
+    "en": "Here “apenas” means “almost not”. In Mexico it can also mean “only just now”."
+   },
+   {
+    "text": "easily",
+    "es": "Sin dificultad es «fácilmente». El ruido lo hace difícil.",
+    "en": "Easily is “fácilmente”. The noise makes it hard, not easy."
+   },
+   {
+    "text": "suddenly",
+    "es": "Algo inesperado pasa «de repente».",
+    "en": "Suddenly is “de repente”."
+   },
+   {
+    "text": "sadly",
+    "es": "Con pena es «tristemente». Parece «pena», pero no lo es.",
+    "en": "Sadly is “tristemente”. It contains “pena”, but that isn’t the meaning."
+   }
+  ],
+  "say": [
+   "apenas"
+  ],
+  "source": "starter"
+ },
+ {
+  "id": "aprovechar-1",
+  "strand": "vocab",
+  "concept": "aprovechar",
+  "label": "aprovechar",
+  "d": 45,
+  "ask": {
+   "es": "¿Qué significa «aprovechar» aquí?",
+   "en": "What does “aprovechar” mean here?"
+  },
+  "text": "Vamos a **aprovechar** el buen tiempo para ir a la playa.",
+  "gloss": "Let’s make the most of the good weather and go to the beach.",
+  "optLang": "en",
+  "options": [
+   {
+    "text": "make the most of",
+    "ok": true,
+    "es": "Aprovechar algo es usarlo bien mientras lo tienes.",
+    "en": "It is to use something well while you have it."
+   },
+   {
+    "text": "give approval to",
+    "es": "Decir que algo está bien es aprobar.",
+    "en": "To approve is “aprobar”."
+   },
+   {
+    "text": "wait patiently for",
+    "es": "Dejar que llegue el momento es esperar.",
+    "en": "To wait for is “esperar”."
+   },
+   {
+    "text": "complain about",
+    "es": "Decir que algo te molesta es quejarse.",
+    "en": "To complain is “quejarse”."
+   }
+  ],
+  "say": [
+   "aprovechar"
+  ],
+  "source": "starter"
+ },
+ {
+  "id": "rechazar-1",
+  "strand": "vocab",
+  "concept": "rechazar",
+  "label": "rechazar",
+  "d": 47,
+  "ask": {
+   "es": "¿Qué significa «rechazar» aquí?",
+   "en": "What does “rechazar” mean here?"
+  },
+  "text": "La empresa **rechazó** nuestra propuesta.",
+  "gloss": "The company rejected our proposal.",
+  "optLang": "es",
+  "options": [
+   {
+    "text": "no aceptó",
+    "ok": true,
+    "es": "Rechazar es decir que no a una oferta o idea.",
+    "en": "“Rechazar” is to say no to an offer or idea."
+   },
+   {
+    "text": "mejoró",
+    "es": "Mejorar es hacer algo más bueno.",
+    "en": "“Mejorar” is to improve something."
+   },
+   {
+    "text": "recibió",
+    "es": "Recibir es solo tenerla en las manos, sin decidir.",
+    "en": "“Recibir” is only to receive it, without deciding."
+   },
+   {
+    "text": "copió",
+    "es": "Copiar es hacer algo igual.",
+    "en": "“Copiar” is to copy."
+   }
+  ],
+  "say": [
+   "rechazar"
+  ],
+  "source": "starter"
+ },
+ {
+  "id": "sin-embargo-1",
+  "strand": "vocab",
+  "concept": "sin-embargo",
+  "label": "sin embargo",
+  "d": 44,
+  "ask": {
+   "es": "¿Qué significa «sin embargo» aquí?",
+   "en": "What does “sin embargo” mean here?"
+  },
+  "text": "Estudió mucho; **sin embargo**, no aprobó el examen.",
+  "gloss": "She studied a lot; however, she didn’t pass the exam.",
+  "optLang": "es",
+  "options": [
+   {
+    "text": "pero",
+    "ok": true,
+    "es": "«Sin embargo» presenta un contraste, como «pero».",
+    "en": "It introduces a contrast, like “but”."
+   },
+   {
+    "text": "por eso",
+    "es": "«Por eso» da una consecuencia, y aquí el resultado sorprende.",
+    "en": "“Por eso” gives a consequence, but here the result is a surprise."
+   },
+   {
+    "text": "además",
+    "es": "«Además» añade información del mismo tipo.",
+    "en": "“Además” adds more of the same: “besides”."
+   },
+   {
+    "text": "porque",
+    "es": "«Porque» da una causa.",
+    "en": "“Porque” gives a cause."
+   }
+  ],
+  "say": [
+   "sin embargo"
+  ],
+  "source": "starter"
+ },
+ {
+  "id": "escaso-1",
+  "strand": "vocab",
+  "concept": "escaso",
+  "label": "escaso",
+  "d": 52,
+  "ask": {
+   "es": "¿Qué significa «escaso» aquí?",
+   "en": "What does “escaso” mean here?"
+  },
+  "text": "El agua es muy **escasa** en esta región.",
+  "gloss": "Water is very scarce in this region.",
+  "optLang": "es",
+  "options": [
+   {
+    "text": "hay muy poca",
+    "ok": true,
+    "es": "Escaso es lo que existe en poca cantidad.",
+    "en": "“Escaso” describes something there is little of."
+   },
+   {
+    "text": "está sucia",
+    "es": "Lo que no está limpio es sucio.",
+    "en": "“Sucia” is dirty."
+   },
+   {
+    "text": "cuesta mucho",
+    "es": "Puede ser cara por ser escasa, pero eso es la consecuencia.",
+    "en": "It may be expensive because it is scarce, but that is the consequence."
+   },
+   {
+    "text": "sabe mal",
+    "es": "El sabor no tiene relación con «escaso».",
+    "en": "That is about taste, which has nothing to do with “escaso”."
+   }
+  ],
+  "say": [
+   "escaso"
+  ],
+  "source": "starter"
+ },
+ {
+  "id": "soler-1",
+  "strand": "vocab",
+  "concept": "soler",
+  "label": "soler",
+  "d": 49,
+  "ask": {
+   "es": "¿Qué significa «soler» aquí?",
+   "en": "What does “soler” mean here?"
+  },
+  "text": "Los domingos **suelo** visitar a mis abuelos.",
+  "gloss": "On Sundays I usually visit my grandparents.",
+  "optLang": "es",
+  "options": [
+   {
+    "text": "normalmente visito",
+    "ok": true,
+    "es": "«Soler + infinitivo» expresa una costumbre.",
+    "en": "“Soler + infinitive” expresses a habit."
+   },
+   {
+    "text": "prefiero visitar",
+    "es": "Eso habla de gustos, no de costumbres.",
+    "en": "That is about preference, not habit."
+   },
+   {
+    "text": "debo visitar",
+    "es": "Eso es una obligación.",
+    "en": "That is an obligation."
+   },
+   {
+    "text": "casi nunca visito",
+    "es": "Es lo contrario: «suelo» indica que pasa a menudo.",
+    "en": "That is the opposite: “suelo” says it happens often."
+   }
+  ],
+  "say": [
+   "soler"
+  ],
+  "source": "starter"
+ },
+ {
+  "id": "averiguar-1",
+  "strand": "vocab",
+  "concept": "averiguar",
+  "label": "averiguar",
+  "d": 55,
+  "ask": {
+   "es": "¿Qué significa «averiguar» aquí?",
+   "en": "What does “averiguar” mean here?"
+  },
+  "text": "Tengo que **averiguar** a qué hora sale el último tren.",
+  "gloss": "I have to find out what time the last train leaves.",
+  "optLang": "es",
+  "options": [
+   {
+    "text": "descubrir un dato",
+    "ok": true,
+    "es": "Averiguar es buscar una información hasta encontrarla.",
+    "en": "It is to look for information until you find it."
+   },
+   {
+    "text": "cambiar un plan",
+    "es": "Eso sería modificar.",
+    "en": "That would be “modificar”, to change."
+   },
+   {
+    "text": "reparar una avería",
+    "es": "Una avería es un daño mecánico; se parece solo en el sonido.",
+    "en": "An “avería” is a breakdown. It only sounds similar."
+   },
+   {
+    "text": "explicar una cosa",
+    "es": "Quien averigua todavía no sabe; no puede explicar.",
+    "en": "Someone finding out doesn’t know yet, so can’t explain it."
+   }
+  ],
+  "say": [
+   "averiguar"
+  ],
+  "source": "starter"
+ },
+ {
+  "id": "desempenar-1",
+  "strand": "vocab",
+  "concept": "desempenar",
+  "label": "desempeñar",
+  "d": 62,
+  "ask": {
+   "es": "¿Qué significa «desempeñar» aquí?",
+   "en": "What does “desempeñar” mean here?"
+  },
+  "text": "Ella **desempeña** un papel clave en el equipo.",
+  "gloss": "She plays a key role in the team.",
+  "optLang": "es",
+  "options": [
+   {
+    "text": "cumple una función",
+    "ok": true,
+    "es": "«Desempeñar un papel» es realizar una función.",
+    "en": "“Desempeñar un papel” is to carry out a role."
+   },
+   {
+    "text": "rechaza una tarea",
+    "es": "Es lo contrario de aceptar y realizar una función.",
+    "en": "That is the opposite of taking on a role."
+   },
+   {
+    "text": "escribe un informe",
+    "es": "«Papel» aquí es «función», no una hoja.",
+    "en": "“Papel” here means role, not a sheet of paper."
+   },
+   {
+    "text": "busca un puesto",
+    "es": "Quien lo desempeña ya lo tiene.",
+    "en": "Someone who “desempeña” a role already has it."
+   }
+  ],
+  "say": [
+   "desempeñar"
+  ],
+  "source": "starter"
+ },
+ {
+  "id": "rasgo-1",
+  "strand": "vocab",
+  "concept": "rasgo",
+  "label": "el rasgo",
+  "d": 59,
+  "ask": {
+   "es": "¿Qué significa «el rasgo» aquí?",
+   "en": "What does “el rasgo” mean here?"
+  },
+  "text": "La paciencia es su **rasgo** más admirable.",
+  "gloss": "Patience is his most admirable trait.",
+  "optLang": "es",
+  "options": [
+   {
+    "text": "característica",
+    "ok": true,
+    "es": "Un rasgo es una característica de una persona o cosa.",
+    "en": "A “rasgo” is a feature or trait."
+   },
+   {
+    "text": "equivocación",
+    "es": "Un error no sería admirable.",
+    "en": "A mistake would not be admirable."
+   },
+   {
+    "text": "obligación",
+    "es": "Eso es algo que debes hacer.",
+    "en": "That is something you must do."
+   },
+   {
+    "text": "herida leve",
+    "es": "Eso es un rasguño, una palabra parecida.",
+    "en": "That is “rasguño”, a scratch, which looks similar."
+   }
+  ],
+  "say": [
+   "rasgo"
+  ],
+  "source": "starter"
+ },
+ {
+  "id": "lograr-1",
+  "strand": "vocab",
+  "concept": "lograr",
+  "label": "lograr",
+  "d": 50,
+  "ask": {
+   "es": "¿Qué significa «lograr» aquí?",
+   "en": "What does “lograr” mean here?"
+  },
+  "text": "Por fin **logré** abrir la caja.",
+  "gloss": "I finally managed to open the box.",
+  "optLang": "es",
+  "options": [
+   {
+    "text": "pude, con esfuerzo",
+    "ok": true,
+    "es": "«Lograr + infinitivo» es conseguir hacer algo difícil.",
+    "en": "“Lograr + infinitive” is to manage to do something hard."
+   },
+   {
+    "text": "quise, sin éxito",
+    "es": "«Por fin» indica que sí hubo éxito.",
+    "en": "“Por fin” tells you that it did work."
+   },
+   {
+    "text": "olvidé otra vez",
+    "es": "Olvidar es no recordar.",
+    "en": "“Olvidar” is to forget."
+   },
+   {
+    "text": "decidí de pronto",
+    "es": "Decidir no asegura el resultado; «lograr» sí.",
+    "en": "Deciding doesn’t guarantee the result; “lograr” does."
+   }
+  ],
+  "say": [
+   "lograr"
+  ],
+  "source": "starter"
+ },
+ {
+  "id": "estorbar-1",
+  "strand": "vocab",
+  "concept": "estorbar",
+  "label": "estorbar",
+  "d": 66,
+  "ask": {
+   "es": "¿Qué significa «estorbar» aquí?",
+   "en": "What does “estorbar” mean here?"
+  },
+  "text": "Quita esa silla, que **estorba** el paso.",
+  "gloss": "Move that chair, it’s in the way.",
+  "optLang": "es",
+  "options": [
+   {
+    "text": "impide pasar bien",
+    "ok": true,
+    "es": "Estorbar es ser un obstáculo o una molestia.",
+    "en": "It is to be an obstacle or get in the way."
+   },
+   {
+    "text": "ayuda a caminar",
+    "es": "Es lo contrario; por eso piden quitarla.",
+    "en": "The opposite, which is why they ask to move it."
+   },
+   {
+    "text": "adorna la entrada",
+    "es": "Adornar es hacer algo más bonito.",
+    "en": "“Adornar” is to decorate."
+   },
+   {
+    "text": "marca el camino",
+    "es": "Una señal marca el camino; no se pide quitarla.",
+    "en": "A sign marks the way; you wouldn’t ask to remove it."
+   }
+  ],
+  "say": [
+   "estorbar"
+  ],
+  "source": "starter"
+ },
+ {
+  "id": "agobiar-1",
+  "strand": "vocab",
+  "concept": "agobiar",
+  "label": "agobiar",
+  "d": 69,
+  "ask": {
+   "es": "¿Qué significa «agobiar» aquí?",
+   "en": "What does “agobiar” mean here?"
+  },
+  "text": "Me **agobia** tener tantas cosas pendientes.",
+  "gloss": "Having so many things to do overwhelms me.",
+  "optLang": "es",
+  "options": [
+   {
+    "text": "me causa estrés",
+    "ok": true,
+    "es": "Agobiar es causar una sensación de presión o angustia.",
+    "en": "It is to cause a feeling of pressure or being overwhelmed."
+   },
+   {
+    "text": "me da orgullo",
+    "es": "Sentirse orgulloso es positivo; «agobiar» es negativo.",
+    "en": "Pride is positive; “agobiar” is negative."
+   },
+   {
+    "text": "me da igual",
+    "es": "Eso significa que no te importa.",
+    "en": "That means you don’t care."
+   },
+   {
+    "text": "me causa risa",
+    "es": "Eso se dice «me hace gracia».",
+    "en": "That would be “me hace gracia”."
+   }
+  ],
+  "say": [
+   "agobiar"
+  ],
+  "source": "starter"
+ },
+ {
+  "id": "ambos-1",
+  "strand": "vocab",
+  "concept": "ambos",
+  "label": "ambos",
+  "d": 35,
+  "ask": {
+   "es": "¿Qué significa «ambos» aquí?",
+   "en": "What does “ambos” mean here?"
+  },
+  "text": "Tengo dos hermanos y **ambos** son médicos.",
+  "gloss": "I have two brothers and both are doctors.",
+  "optLang": "en",
+  "options": [
+   {
+    "text": "both",
+    "ok": true,
+    "es": "Ambos significa «los dos».",
+    "en": "“Ambos” means “the two of them”."
+   },
+   {
+    "text": "almost",
+    "es": "«Casi» expresa que falta poco.",
+    "en": "Almost is “casi”."
+   },
+   {
+    "text": "neither",
+    "es": "Ninguno de los dos: es lo contrario.",
+    "en": "Neither is “ninguno de los dos”, the opposite."
+   },
+   {
+    "text": "they",
+    "es": "El pronombre es «ellos».",
+    "en": "They is “ellos”."
+   }
+  ],
+  "say": [
+   "ambos"
+  ],
+  "source": "starter"
+ },
+ {
+  "id": "disfrutar-1",
+  "strand": "vocab",
+  "concept": "disfrutar",
+  "label": "disfrutar",
+  "d": 26,
+  "ask": {
+   "es": "¿Qué significa «disfrutar» aquí?",
+   "en": "What does “disfrutar” mean here?"
+  },
+  "text": "Los niños **disfrutan** mucho de las vacaciones.",
+  "gloss": "The children really enjoy the holidays.",
+  "optLang": "en",
+  "options": [
+   {
+    "text": "enjoy",
+    "ok": true,
+    "es": "Disfrutar de algo es pasarlo bien con ello.",
+    "en": "“Disfrutar de” is to have a good time with something."
+   },
+   {
+    "text": "need",
+    "es": "Si algo te hace falta, lo necesitas.",
+    "en": "Need is “necesitar”."
+   },
+   {
+    "text": "dream",
+    "es": "Imaginar cosas al dormir es soñar.",
+    "en": "To dream is “soñar”."
+   },
+   {
+    "text": "spend",
+    "es": "Usar dinero o tiempo es gastar o pasar.",
+    "en": "To spend is “gastar” or “pasar”."
+   }
+  ],
+  "say": [
+   "disfrutar"
+  ],
+  "source": "starter"
+ },
+ {
+  "id": "basura-1",
+  "strand": "vocab",
+  "concept": "basura",
+  "label": "la basura",
+  "d": 19,
+  "ask": {
+   "es": "¿Qué significa «la basura» aquí?",
+   "en": "What does “la basura” mean here?"
+  },
+  "text": "¿Puedes sacar la **basura**, por favor?",
+  "gloss": "Can you take out the trash, please?",
+  "optLang": "en",
+  "options": [
+   {
+    "text": "trash",
+    "ok": true,
+    "es": "La basura son las cosas que ya no sirven y se tiran.",
+    "en": "“Basura” is what you throw away."
+   },
+   {
+    "text": "chair",
+    "es": "El mueble para sentarse es la silla.",
+    "en": "Chair is “silla”."
+   },
+   {
+    "text": "laundry",
+    "es": "La ropa por lavar es la ropa sucia.",
+    "en": "Laundry is “ropa sucia”."
+   },
+   {
+    "text": "money",
+    "es": "Con lo que se paga es el dinero.",
+    "en": "Money is “dinero”."
+   }
+  ],
+  "say": [
+   "basura"
+  ],
+  "source": "starter"
+ },
+ {
+  "id": "hallazgo-1",
+  "strand": "vocab",
+  "concept": "hallazgo",
+  "label": "el hallazgo",
+  "d": 73,
+  "ask": {
+   "es": "¿Qué significa «el hallazgo» aquí?",
+   "en": "What does “el hallazgo” mean here?"
+  },
+  "text": "El **hallazgo** cambió lo que sabíamos de los mayas.",
+  "gloss": "The discovery changed what we knew about the Maya.",
+  "optLang": "es",
+  "options": [
+   {
+    "text": "descubrimiento",
+    "ok": true,
+    "es": "Un hallazgo es algo que se encuentra. Viene de «hallar».",
+    "en": "A “hallazgo” is something found. It comes from “hallar”, to find."
+   },
+   {
+    "text": "regalo valioso",
+    "es": "Eso es algo que alguien te da.",
+    "en": "That is something someone gives you."
+   },
+   {
+    "text": "desastre natural",
+    "es": "Un terremoto, por ejemplo; no aporta conocimiento por sí mismo.",
+    "en": "An earthquake, say; the word has nothing to do with disasters."
+   },
+   {
+    "text": "acuerdo político",
+    "es": "Un pacto entre personas o países es un acuerdo.",
+    "en": "A pact between people or countries is an “acuerdo”."
+   }
+  ],
+  "say": [
+   "hallazgo"
+  ],
+  "source": "starter"
+ },
+ {
+  "id": "menospreciar-1",
+  "strand": "vocab",
+  "concept": "menospreciar",
+  "label": "menospreciar",
+  "d": 77,
+  "ask": {
+   "es": "¿Qué significa «menospreciar» aquí?",
+   "en": "What does “menospreciar” mean here?"
+  },
+  "text": "No **menosprecies** el trabajo de los demás.",
+  "gloss": "Don’t belittle other people’s work.",
+  "optLang": "es",
+  "options": [
+   {
+    "text": "valores de menos",
+    "ok": true,
+    "es": "Menospreciar es dar a algo menos valor del que tiene.",
+    "en": "It is to give something less value than it deserves."
+   },
+   {
+    "text": "copies en secreto",
+    "es": "Eso es plagiar.",
+    "en": "That is “plagiar”, to plagiarize."
+   },
+   {
+    "text": "cobres muy barato",
+    "es": "«Precio» comparte raíz, pero aquí el valor no es dinero.",
+    "en": "“Precio” shares the root, but the value here isn’t money."
+   },
+   {
+    "text": "hagas tú mismo",
+    "es": "Hacer lo que le toca a otro es otra idea.",
+    "en": "Doing someone else’s job is a different idea."
+   }
+  ],
+  "say": [
+   "menospreciar"
+  ],
+  "source": "starter"
+ },
+ {
+  "id": "soslayar-1",
+  "strand": "vocab",
+  "concept": "soslayar",
+  "label": "soslayar",
+  "d": 86,
+  "ask": {
+   "es": "¿Qué significa «soslayar» aquí?",
+   "en": "What does “soslayar” mean here?"
+  },
+  "text": "El ministro **soslayó** las preguntas más incómodas.",
+  "gloss": "The minister sidestepped the most awkward questions.",
+  "optLang": "es",
+  "options": [
+   {
+    "text": "evitó con habilidad",
+    "ok": true,
+    "es": "Soslayar es pasar de lado ante una dificultad.",
+    "en": "It is to get around a difficulty, passing it by the side."
+   },
+   {
+    "text": "contestó con detalle",
+    "es": "Hizo lo contrario: no las enfrentó.",
+    "en": "He did the opposite: he didn’t face them."
+   },
+   {
+    "text": "anotó con cuidado",
+    "es": "Anotar es escribir algo para recordarlo.",
+    "en": "“Anotar” is to write something down."
+   },
+   {
+    "text": "provocó sin querer",
+    "es": "Provocar es causar; aquí las preguntas ya existían.",
+    "en": "“Provocar” is to cause; here the questions already existed."
+   }
+  ],
+  "say": [
+   "soslayar"
+  ],
+  "source": "starter"
+ },
+ {
+  "id": "acervo-1",
+  "strand": "vocab",
+  "concept": "acervo",
+  "label": "el acervo",
+  "d": 90,
+  "ask": {
+   "es": "¿Qué significa «el acervo» aquí?",
+   "en": "What does “el acervo” mean here?"
+  },
+  "text": "Estas canciones forman parte del **acervo** cultural del país.",
+  "gloss": "These songs are part of the country’s cultural heritage.",
+  "optLang": "es",
+  "options": [
+   {
+    "text": "conjunto de bienes",
+    "ok": true,
+    "es": "El acervo es el conjunto de bienes culturales acumulados.",
+    "en": "It is the accumulated body of cultural assets."
+   },
+   {
+    "text": "conflicto antiguo",
+    "es": "Nada en la palabra indica una disputa.",
+    "en": "Nothing in the word suggests a dispute."
+   },
+   {
+    "text": "calendario oficial",
+    "es": "Eso es una lista de fechas.",
+    "en": "That is a list of dates."
+   },
+   {
+    "text": "carácter agresivo",
+    "es": "Eso sería «acerbo», con b: áspero o cruel.",
+    "en": "That is closer to “acerbo”, with a b: harsh or bitter."
+   }
+  ],
+  "say": [
+   "acervo"
+  ],
+  "source": "starter"
+ },
+ {
+  "id": "paulatino-1",
+  "strand": "vocab",
+  "concept": "paulatino",
+  "label": "paulatino",
+  "d": 81,
+  "ask": {
+   "es": "¿Qué significa «paulatino» aquí?",
+   "en": "What does “paulatino” mean here?"
+  },
+  "text": "Hubo un cambio **paulatino** en sus opiniones.",
+  "gloss": "There was a gradual change in his opinions.",
+  "optLang": "es",
+  "options": [
+   {
+    "text": "poco a poco",
+    "ok": true,
+    "es": "Paulatino es lo que ocurre lentamente, por pasos.",
+    "en": "It describes something that happens slowly, step by step."
+   },
+   {
+    "text": "de repente",
+    "es": "Es lo contrario: eso sería un cambio brusco.",
+    "en": "The opposite: that would be “brusco”."
+   },
+   {
+    "text": "sin motivo",
+    "es": "La palabra habla de velocidad, no de causa.",
+    "en": "The word is about speed, not cause."
+   },
+   {
+    "text": "para mal",
+    "es": "No indica si el cambio es bueno o malo.",
+    "en": "It doesn’t say whether the change is good or bad."
+   }
+  ],
+  "say": [
+   "paulatino"
+  ],
+  "source": "starter"
+ },
+ {
+  "id": "desvelar-1",
+  "strand": "vocab",
+  "concept": "desvelar",
+  "label": "desvelarse",
+  "d": 57,
+  "ask": {
+   "es": "¿Qué significa «desvelarse» aquí?",
+   "en": "What does “desvelarse” mean here?"
+  },
+  "text": "Anoche **me desvelé** y hoy no puedo con el sueño.",
+  "gloss": "Last night I was up late and today I can barely stay awake.",
+  "optLang": "es",
+  "options": [
+   {
+    "text": "no pude dormir",
+    "ok": true,
+    "es": "Desvelarse es quedarse sin dormir por la noche.",
+    "en": "It is to lose sleep or stay up at night."
+   },
+   {
+    "text": "dormí de más",
+    "es": "Entonces hoy no tendría tanto sueño.",
+    "en": "Then he wouldn’t be so sleepy today."
+   },
+   {
+    "text": "tuve pesadillas",
+    "es": "Una pesadilla es un mal sueño; para eso hay que dormir.",
+    "en": "A “pesadilla” is a nightmare, and for that you need to be asleep."
+   },
+   {
+    "text": "conté un secreto",
+    "es": "«Desvelar un secreto» existe, pero aquí es reflexivo y habla del sueño.",
+    "en": "“Desvelar un secreto” does exist, but here it is reflexive and about sleep."
+   }
+  ],
+  "say": [
+   "desvelarse"
+  ],
+  "source": "starter"
+ },
+ {
+  "id": "sobremesa-1",
+  "strand": "vocab",
+  "concept": "sobremesa",
+  "label": "la sobremesa",
+  "d": 64,
+  "ask": {
+   "es": "¿Qué significa «la sobremesa» aquí?",
+   "en": "What does “la sobremesa” mean here?"
+  },
+  "text": "La **sobremesa** duró hasta las seis de la tarde.",
+  "gloss": "The after-lunch conversation went on until six in the evening.",
+  "optLang": "es",
+  "options": [
+   {
+    "text": "charla tras comer",
+    "ok": true,
+    "es": "Es el rato que se pasa en la mesa después de comer. No hay una palabra igual en inglés.",
+    "en": "It is the time spent at the table after a meal. English has no single word for it."
+   },
+   {
+    "text": "tela de la mesa",
+    "es": "Eso es el mantel.",
+    "en": "That is “mantel”, the tablecloth."
+   },
+   {
+    "text": "siesta muy larga",
+    "es": "Dormir después de comer es la siesta; aquí la gente sigue en la mesa.",
+    "en": "A nap is “siesta”; here people are still at the table."
+   },
+   {
+    "text": "lavado de platos",
+    "es": "Eso se hace después, en la cocina.",
+    "en": "That happens later, in the kitchen."
+   }
+  ],
+  "say": [
+   "sobremesa"
+  ],
+  "source": "starter"
+ },
+ {
+  "id": "ser-estar-lugar-1",
+  "strand": "grammar",
+  "concept": "ser-estar-lugar",
+  "label": "ser y estar: lugar",
+  "d": 8,
+  "ask": {
+   "es": "Completa la frase.",
+   "en": "Complete the sentence."
+  },
+  "text": "Mis llaves ___ en la mesa.",
+  "gloss": "My keys are on the table.",
+  "optLang": "es",
+  "options": [
+   {
+    "text": "están",
+    "ok": true,
+    "es": "Para decir dónde se encuentra una cosa se usa «estar».",
+    "en": "To say where a thing is, use “estar”."
+   },
+   {
+    "text": "son",
+    "es": "«Ser» dice qué es algo, no dónde está.",
+    "en": "“Ser” says what something is, not where it is."
+   },
+   {
+    "text": "está",
+    "es": "El verbo es correcto, pero «llaves» es plural.",
+    "en": "Right verb, but “llaves” is plural."
+   },
+   {
+    "text": "hay",
+    "es": "«Hay» presenta algo nuevo y no va con «mis».",
+    "en": "“Hay” introduces something new and doesn’t go with “mis”."
+   }
+  ],
+  "say": [
+   "están"
+  ],
+  "source": "starter"
+ },
+ {
+  "id": "presente-regular-1",
+  "strand": "grammar",
+  "concept": "presente-regular",
+  "label": "presente: nosotros",
+  "d": 5,
+  "ask": {
+   "es": "Completa la frase.",
+   "en": "Complete the sentence."
+  },
+  "text": "Nosotros ___ en un hospital.",
+  "gloss": "We work in a hospital.",
+  "optLang": "es",
+  "options": [
+   {
+    "text": "trabajamos",
+    "ok": true,
+    "es": "Con «nosotros», los verbos en -ar terminan en -amos.",
+    "en": "With “nosotros”, -ar verbs end in -amos."
+   },
+   {
+    "text": "trabajan",
+    "es": "Esa forma es para ellos, ellas o ustedes.",
+    "en": "That form goes with ellos, ellas or ustedes."
+   },
+   {
+    "text": "trabajo",
+    "es": "Esa forma es para «yo».",
+    "en": "That form goes with “yo”."
+   },
+   {
+    "text": "trabajar",
+    "es": "Es el infinitivo; falta conjugarlo.",
+    "en": "That is the infinitive; it needs conjugating."
+   }
+  ],
+  "say": [
+   "trabajamos"
+  ],
+  "source": "starter"
+ },
+ {
+  "id": "gustar-1",
+  "strand": "grammar",
+  "concept": "gustar",
+  "label": "gustar",
+  "d": 13,
+  "ask": {
+   "es": "Completa la frase.",
+   "en": "Complete the sentence."
+  },
+  "text": "A mi hermano le ___ los gatos.",
+  "gloss": "My brother likes cats.",
+  "optLang": "es",
+  "options": [
+   {
+    "text": "gustan",
+    "ok": true,
+    "es": "El verbo concuerda con lo que gusta: «los gatos», plural.",
+    "en": "The verb agrees with the thing liked: “los gatos”, plural."
+   },
+   {
+    "text": "gusta",
+    "es": "Sería correcto con algo singular: «le gusta el gato».",
+    "en": "Right for something singular: “le gusta el gato”."
+   },
+   {
+    "text": "gusto",
+    "es": "«Yo gusto» significaría que otros me quieren a mí.",
+    "en": "“Yo gusto” would mean that others like me."
+   },
+   {
+    "text": "gustar",
+    "es": "Falta conjugar el verbo.",
+    "en": "The verb needs conjugating."
+   }
+  ],
+  "say": [
+   "gustan"
+  ],
+  "source": "starter"
+ },
+ {
+  "id": "ir-a-futuro-1",
+  "strand": "grammar",
+  "concept": "ir-a-futuro",
+  "label": "ir a + infinitivo",
+  "d": 10,
+  "ask": {
+   "es": "¿Qué quiere decir esta frase?",
+   "en": "What is this sentence saying?"
+  },
+  "text": "Voy a llamar a mi madre esta noche.",
+  "gloss": "I’m going to call my mother tonight.",
+  "optLang": "en",
+  "options": [
+   {
+    "text": "I’m going to call my mother.",
+    "ok": true,
+    "es": "«Ir a + infinitivo» expresa un plan futuro.",
+    "en": "“Ir a + infinitive” expresses a future plan."
+   },
+   {
+    "text": "I went to call my mother.",
+    "es": "Eso sería pasado: «fui a llamar».",
+    "en": "That would be the past: “fui a llamar”."
+   },
+   {
+    "text": "I always call my mother.",
+    "es": "Una costumbre sería «siempre llamo».",
+    "en": "A habit would be “siempre llamo”."
+   },
+   {
+    "text": "I have to call my mother.",
+    "es": "La obligación es «tengo que llamar».",
+    "en": "Obligation is “tengo que llamar”."
+   }
+  ],
+  "say": [
+   "llamar"
+  ],
+  "source": "starter"
+ },
+ {
+  "id": "ser-estar-estado-1",
+  "strand": "grammar",
+  "concept": "ser-estar-estado",
+  "label": "ser y estar: estado",
+  "d": 20,
+  "ask": {
+   "es": "Completa la frase.",
+   "en": "Complete the sentence."
+  },
+  "text": "Hoy ___ muy cansado porque no dormí bien.",
+  "gloss": "Today I’m very tired because I didn’t sleep well.",
+  "optLang": "es",
+  "options": [
+   {
+    "text": "estoy",
+    "ok": true,
+    "es": "Un estado que cambia, como el cansancio, va con «estar».",
+    "en": "A changeable state, like tiredness, takes “estar”."
+   },
+   {
+    "text": "soy",
+    "es": "«Soy cansado» significaría que canso a los demás.",
+    "en": "“Soy cansado” would mean that I am a tiring person."
+   },
+   {
+    "text": "tengo",
+    "es": "«Tener» va con sustantivos: «tengo sueño».",
+    "en": "“Tener” goes with nouns: “tengo sueño”."
+   },
+   {
+    "text": "hago",
+    "es": "«Hacer» no se usa para estados personales.",
+    "en": "“Hacer” isn’t used for personal states."
+   }
+  ],
+  "say": [
+   "estoy"
+  ],
+  "source": "starter"
+ },
+ {
+  "id": "preterito-irregular-1",
+  "strand": "grammar",
+  "concept": "preterito-irregular",
+  "label": "pretérito irregular: tener",
+  "d": 23,
+  "ask": {
+   "es": "Completa la frase.",
+   "en": "Complete the sentence."
+  },
+  "text": "Ayer ___ una reunión de tres horas.",
+  "gloss": "Yesterday I had a three-hour meeting.",
+  "optLang": "es",
+  "options": [
+   {
+    "text": "tuve",
+    "ok": true,
+    "es": "«Tener» es irregular en pasado: tuve, tuviste, tuvo.",
+    "en": "“Tener” is irregular in the past: tuve, tuviste, tuvo."
+   },
+   {
+    "text": "tení",
+    "es": "Parece la forma regular, pero no existe.",
+    "en": "It looks like the regular form, but it doesn’t exist."
+   },
+   {
+    "text": "tengo",
+    "es": "Es presente y la frase dice «ayer».",
+    "en": "That is present and the sentence says “ayer”."
+   },
+   {
+    "text": "tener",
+    "es": "Es el infinitivo; falta conjugarlo.",
+    "en": "That is the infinitive; it needs conjugating."
+   }
+  ],
+  "say": [
+   "tuve"
+  ],
+  "source": "starter"
+ },
+ {
+  "id": "pronombre-lo-1",
+  "strand": "grammar",
+  "concept": "pronombre-lo",
+  "label": "pronombre de objeto directo",
+  "d": 22,
+  "ask": {
+   "es": "Completa la frase.",
+   "en": "Complete the sentence."
+  },
+  "text": "—¿Compraste el pan? —Sí, ___ compré esta mañana.",
+  "gloss": "“Did you buy the bread?” “Yes, I bought it this morning.”",
+  "optLang": "es",
+  "options": [
+   {
+    "text": "lo",
+    "ok": true,
+    "es": "«Lo» reemplaza a «el pan», masculino singular.",
+    "en": "“Lo” stands for “el pan”, masculine singular."
+   },
+   {
+    "text": "le",
+    "es": "«Le» es para la persona que recibe algo.",
+    "en": "“Le” is for the person who receives something."
+   },
+   {
+    "text": "la",
+    "es": "«La» reemplaza un nombre femenino.",
+    "en": "“La” stands for a feminine noun."
+   },
+   {
+    "text": "se",
+    "es": "«Se» no reemplaza un objeto directo.",
+    "en": "“Se” doesn’t stand for a direct object."
+   }
+  ],
+  "say": [
+   "lo"
+  ],
+  "source": "starter"
+ },
+ {
+  "id": "imperfecto-costumbre-1",
+  "strand": "grammar",
+  "concept": "imperfecto-costumbre",
+  "label": "imperfecto: costumbre",
+  "d": 29,
+  "ask": {
+   "es": "Completa la frase.",
+   "en": "Complete the sentence."
+  },
+  "text": "Cuando era niño, ___ al parque todos los días.",
+  "gloss": "When I was a child, I used to go to the park every day.",
+  "optLang": "es",
+  "options": [
+   {
+    "text": "iba",
+    "ok": true,
+    "es": "El imperfecto describe acciones repetidas en el pasado.",
+    "en": "The imperfect describes repeated actions in the past."
+   },
+   {
+    "text": "fui",
+    "es": "El pretérito cuenta algo completo, no una costumbre.",
+    "en": "The preterite tells a completed event, not a habit."
+   },
+   {
+    "text": "voy",
+    "es": "Es presente, y «era niño» habla del pasado.",
+    "en": "That is present, and “era niño” is about the past."
+   },
+   {
+    "text": "iré",
+    "es": "Es futuro.",
+    "en": "That is future."
+   }
+  ],
+  "say": [
+   "iba"
+  ],
+  "source": "starter"
+ },
+ {
+  "id": "preterito-imperfecto-1",
+  "strand": "grammar",
+  "concept": "preterito-imperfecto",
+  "label": "pretérito e imperfecto juntos",
+  "d": 34,
+  "ask": {
+   "es": "Completa la frase.",
+   "en": "Complete the sentence."
+  },
+  "text": "Mientras yo cocinaba, ___ el teléfono.",
+  "gloss": "While I was cooking, the phone rang.",
+  "optLang": "es",
+  "options": [
+   {
+    "text": "sonó",
+    "ok": true,
+    "es": "La acción que interrumpe va en pretérito; el fondo, en imperfecto.",
+    "en": "The interrupting event takes the preterite; the background, the imperfect."
+   },
+   {
+    "text": "sonaba",
+    "es": "Diría que sonaba todo el tiempo, no que interrumpió.",
+    "en": "That would say it was ringing all along, not that it interrupted."
+   },
+   {
+    "text": "suena",
+    "es": "Es presente; «cocinaba» está en pasado.",
+    "en": "That is present; “cocinaba” is past."
+   },
+   {
+    "text": "ha sonado",
+    "es": "No combina bien con un momento cerrado dentro del pasado.",
+    "en": "It doesn’t fit well with a closed moment inside the past."
+   }
+  ],
+  "say": [
+   "sonó"
+  ],
+  "source": "starter"
+ },
+ {
+  "id": "se-lo-1",
+  "strand": "grammar",
+  "concept": "se-lo",
+  "label": "dos pronombres: se lo",
+  "d": 37,
+  "ask": {
+   "es": "Completa la frase.",
+   "en": "Complete the sentence."
+  },
+  "text": "Si Ana quiere el libro, ___ doy.",
+  "gloss": "If Ana wants the book, I’ll give it to her.",
+  "optLang": "es",
+  "options": [
+   {
+    "text": "se lo",
+    "ok": true,
+    "es": "«Le» cambia a «se» delante de «lo»: le + lo = se lo.",
+    "en": "“Le” becomes “se” before “lo”: le + lo = se lo."
+   },
+   {
+    "text": "le lo",
+    "es": "El orden es lógico, pero «le lo» no existe en español.",
+    "en": "The order makes sense, but “le lo” doesn’t exist in Spanish."
+   },
+   {
+    "text": "lo se",
+    "es": "El orden está al revés: primero la persona, después la cosa.",
+    "en": "The order is reversed: the person first, then the thing."
+   },
+   {
+    "text": "la le",
+    "es": "«El libro» es masculino, y el orden no es posible.",
+    "en": "“El libro” is masculine, and this order isn’t possible."
+   }
+  ],
+  "say": [
+   "se lo"
+  ],
+  "source": "starter"
+ },
+ {
+  "id": "por-para-plazo-1",
+  "strand": "grammar",
+  "concept": "por-para-plazo",
+  "label": "por y para: plazo",
+  "d": 32,
+  "ask": {
+   "es": "Completa la frase.",
+   "en": "Complete the sentence."
+  },
+  "text": "Necesito el informe ___ el viernes.",
+  "gloss": "I need the report by Friday.",
+  "optLang": "es",
+  "options": [
+   {
+    "text": "para",
+    "ok": true,
+    "es": "«Para» marca una fecha límite.",
+    "en": "“Para” marks a deadline."
+   },
+   {
+    "text": "por",
+    "es": "«Por» indicaría duración o causa.",
+    "en": "“Por” would express duration or cause."
+   },
+   {
+    "text": "desde",
+    "es": "«Desde» marca el inicio, no el límite.",
+    "en": "“Desde” marks the start, not the deadline."
+   },
+   {
+    "text": "hace",
+    "es": "«Hace» cuenta tiempo que ya pasó.",
+    "en": "“Hace” counts time that has already passed."
+   }
+  ],
+  "say": [
+   "para"
+  ],
+  "source": "starter"
+ },
+ {
+  "id": "hace-que-1",
+  "strand": "grammar",
+  "concept": "hace-que",
+  "label": "hace + tiempo + que",
+  "d": 30,
+  "ask": {
+   "es": "¿Qué quiere decir esta frase?",
+   "en": "What is this sentence saying?"
+  },
+  "text": "Hace tres años que vivo aquí.",
+  "gloss": "I have lived here for three years.",
+  "optLang": "en",
+  "options": [
+   {
+    "text": "I’ve lived here for three years.",
+    "ok": true,
+    "es": "El presente «vivo» muestra que la situación continúa.",
+    "en": "The present “vivo” shows the situation continues."
+   },
+   {
+    "text": "I lived here three years ago.",
+    "es": "Eso sería «viví aquí hace tres años».",
+    "en": "That would be “viví aquí hace tres años”."
+   },
+   {
+    "text": "I’ll live here for three years.",
+    "es": "El futuro sería «viviré aquí tres años».",
+    "en": "The future would be “viviré aquí tres años”."
+   },
+   {
+    "text": "I’ve been here three times.",
+    "es": "«Años» no es «veces».",
+    "en": "“Años” isn’t “veces”, times."
+   }
+  ],
+  "say": [
+   "hace"
+  ],
+  "source": "starter"
+ },
+ {
+  "id": "subjuntivo-querer-1",
+  "strand": "grammar",
+  "concept": "subjuntivo-querer",
+  "label": "subjuntivo: querer que",
+  "d": 41,
+  "ask": {
+   "es": "Completa la frase.",
+   "en": "Complete the sentence."
+  },
+  "text": "Quiero que tú ___ conmigo.",
+  "gloss": "I want you to come with me.",
+  "optLang": "es",
+  "options": [
+   {
+    "text": "vengas",
+    "ok": true,
+    "es": "«Querer que» + otra persona pide el subjuntivo.",
+    "en": "“Querer que” + a different person calls for the subjunctive."
+   },
+   {
+    "text": "vienes",
+    "es": "Es indicativo; expresa un hecho, no un deseo.",
+    "en": "That is indicative; it states a fact, not a wish."
+   },
+   {
+    "text": "venir",
+    "es": "El infinitivo se usa si es la misma persona: «quiero venir».",
+    "en": "The infinitive works only for the same person: “quiero venir”."
+   },
+   {
+    "text": "vendrás",
+    "es": "El futuro no sigue a «querer que».",
+    "en": "The future doesn’t follow “querer que”."
+   }
+  ],
+  "say": [
+   "vengas"
+  ],
+  "source": "starter"
+ },
+ {
+  "id": "subjuntivo-cuando-1",
+  "strand": "grammar",
+  "concept": "subjuntivo-cuando",
+  "label": "cuando + subjuntivo",
+  "d": 46,
+  "ask": {
+   "es": "Completa la frase.",
+   "en": "Complete the sentence."
+  },
+  "text": "Te llamaré cuando ___ a casa.",
+  "gloss": "I’ll call you when I get home.",
+  "optLang": "es",
+  "options": [
+   {
+    "text": "llegue",
+    "ok": true,
+    "es": "«Cuando» + algo que todavía no ha pasado pide el subjuntivo.",
+    "en": "“Cuando” + something that hasn’t happened yet takes the subjunctive."
+   },
+   {
+    "text": "llego",
+    "es": "Sirve para costumbres: «cuando llego, ceno».",
+    "en": "That works for habits: “cuando llego, ceno”."
+   },
+   {
+    "text": "llegaré",
+    "es": "Parece lógico, pero no se usa futuro después de «cuando».",
+    "en": "It seems logical, but the future isn’t used after “cuando” here."
+   },
+   {
+    "text": "llegué",
+    "es": "Es pasado, y «llamaré» habla del futuro.",
+    "en": "That is past, and “llamaré” is about the future."
+   }
+  ],
+  "say": [
+   "llegue"
+  ],
+  "source": "starter"
+ },
+ {
+  "id": "imperativo-negativo-1",
+  "strand": "grammar",
+  "concept": "imperativo-negativo",
+  "label": "mandato negativo",
+  "d": 39,
+  "ask": {
+   "es": "Completa la frase.",
+   "en": "Complete the sentence."
+  },
+  "text": "No me ___ mentiras.",
+  "gloss": "Don’t tell me lies.",
+  "optLang": "es",
+  "options": [
+   {
+    "text": "digas",
+    "ok": true,
+    "es": "El mandato negativo con «tú» usa el subjuntivo.",
+    "en": "Negative commands with “tú” use the subjunctive."
+   },
+   {
+    "text": "di",
+    "es": "Es el mandato afirmativo: «di la verdad».",
+    "en": "That is the affirmative command: “di la verdad”."
+   },
+   {
+    "text": "dices",
+    "es": "Es presente: describe, no manda.",
+    "en": "That is present: it describes, it doesn’t command."
+   },
+   {
+    "text": "decir",
+    "es": "El infinitivo no se usa así con «me» delante.",
+    "en": "The infinitive isn’t used this way with “me” before it."
+   }
+  ],
+  "say": [
+   "digas"
+  ],
+  "source": "starter"
+ },
+ {
+  "id": "se-accidental-1",
+  "strand": "grammar",
+  "concept": "se-accidental",
+  "label": "se accidental",
+  "d": 51,
+  "ask": {
+   "es": "¿Qué quiere decir esta frase?",
+   "en": "What is this sentence saying?"
+  },
+  "text": "Se me cayó el teléfono al agua.",
+  "gloss": "I dropped my phone in the water (by accident).",
+  "optLang": "en",
+  "options": [
+   {
+    "text": "I dropped my phone in the water by accident.",
+    "ok": true,
+    "es": "«Se me cayó» presenta el hecho como un accidente que me afecta.",
+    "en": "“Se me cayó” presents it as an accident that happened to me."
+   },
+   {
+    "text": "Someone threw my phone in the water.",
+    "es": "«Me tiraron el teléfono» señalaría a otra persona.",
+    "en": "“Me tiraron el teléfono” would point to someone else."
+   },
+   {
+    "text": "I went into the water to get my phone.",
+    "es": "Quien cae es el teléfono, no yo.",
+    "en": "What falls is the phone, not me."
+   },
+   {
+    "text": "My phone doesn’t work in the water.",
+    "es": "La frase no habla de funcionar.",
+    "en": "The sentence isn’t about working."
+   }
+  ],
+  "say": [
+   "se me cayó"
+  ],
+  "source": "starter"
+ },
+ {
+  "id": "condicional-cortesia-1",
+  "strand": "grammar",
+  "concept": "condicional-cortesia",
+  "label": "condicional",
+  "d": 43,
+  "ask": {
+   "es": "Completa la frase.",
+   "en": "Complete the sentence."
+  },
+  "text": "En tu lugar, yo ___ con el médico.",
+  "gloss": "If I were you, I’d talk to the doctor.",
+  "optLang": "es",
+  "options": [
+   {
+    "text": "hablaría",
+    "ok": true,
+    "es": "«En tu lugar» crea una situación imaginaria: condicional.",
+    "en": "“En tu lugar” sets up an imaginary situation, so: conditional."
+   },
+   {
+    "text": "hablaré",
+    "es": "El futuro dice lo que voy a hacer de verdad.",
+    "en": "The future says what I’ll really do."
+   },
+   {
+    "text": "hablé",
+    "es": "El pretérito cuenta algo que ya pasó.",
+    "en": "The preterite tells something that already happened."
+   },
+   {
+    "text": "hable",
+    "es": "El subjuntivo necesita algo que lo introduzca, como «que».",
+    "en": "The subjunctive needs something to trigger it, like “que”."
+   }
+  ],
+  "say": [
+   "hablaría"
+  ],
+  "source": "starter"
+ },
+ {
+  "id": "si-imperfecto-subjuntivo-1",
+  "strand": "grammar",
+  "concept": "si-imperfecto-subjuntivo",
+  "label": "si + imperfecto de subjuntivo",
+  "d": 56,
+  "ask": {
+   "es": "Completa la frase.",
+   "en": "Complete the sentence."
+  },
+  "text": "Si ___ más dinero, viajaría por toda América.",
+  "gloss": "If I had more money, I’d travel all over the Americas.",
+  "optLang": "es",
+  "options": [
+   {
+    "text": "tuviera",
+    "ok": true,
+    "es": "Condición irreal en el presente: si + imperfecto de subjuntivo, condicional.",
+    "en": "Unreal present condition: si + imperfect subjunctive, then conditional."
+   },
+   {
+    "text": "tendría",
+    "es": "El condicional va en la otra parte, no después de «si».",
+    "en": "The conditional goes in the other half, not after “si”."
+   },
+   {
+    "text": "tengo",
+    "es": "Con «tengo», la otra parte sería «viajaré».",
+    "en": "With “tengo”, the other half would be “viajaré”."
+   },
+   {
+    "text": "tenga",
+    "es": "Nunca se usa presente de subjuntivo después de este «si».",
+    "en": "The present subjunctive is never used after this “si”."
+   }
+  ],
+  "say": [
+   "tuviera"
+  ],
+  "source": "starter"
+ },
+ {
+  "id": "aunque-subjuntivo-1",
+  "strand": "grammar",
+  "concept": "aunque-subjuntivo",
+  "label": "aunque + subjuntivo",
+  "d": 61,
+  "ask": {
+   "es": "¿Qué quiere decir esta frase?",
+   "en": "What is this sentence saying?"
+  },
+  "text": "Aunque llueva, saldremos a correr.",
+  "gloss": "Even if it rains, we’ll go for a run.",
+  "optLang": "es",
+  "options": [
+   {
+    "text": "Quizá llueva; saldremos igual.",
+    "ok": true,
+    "es": "El subjuntivo muestra que la lluvia es solo una posibilidad.",
+    "en": "The subjunctive shows that rain is only a possibility."
+   },
+   {
+    "text": "Está lloviendo y saldremos ya.",
+    "es": "Para un hecho real se diría «aunque llueve».",
+    "en": "For a real fact you’d say “aunque llueve”."
+   },
+   {
+    "text": "Saldremos solo si no llueve.",
+    "es": "«Aunque» dice que la lluvia no lo impide.",
+    "en": "“Aunque” says the rain won’t stop us."
+   },
+   {
+    "text": "Salimos porque no llovió.",
+    "es": "La frase habla del futuro, no del pasado.",
+    "en": "The sentence is about the future, not the past."
+   }
+  ],
+  "say": [
+   "llueva"
+  ],
+  "source": "starter"
+ },
+ {
+  "id": "pluscuamperfecto-1",
+  "strand": "grammar",
+  "concept": "pluscuamperfecto",
+  "label": "pluscuamperfecto",
+  "d": 48,
+  "ask": {
+   "es": "Completa la frase.",
+   "en": "Complete the sentence."
+  },
+  "text": "Cuando llegamos al cine, la película ya ___.",
+  "gloss": "When we got to the cinema, the film had already started.",
+  "optLang": "es",
+  "options": [
+   {
+    "text": "había empezado",
+    "ok": true,
+    "es": "Es una acción anterior a otra acción pasada.",
+    "en": "It is an action before another past action."
+   },
+   {
+    "text": "ha empezado",
+    "es": "Se relaciona con el presente, no con «llegamos».",
+    "en": "That connects to the present, not to “llegamos”."
+   },
+   {
+    "text": "empezará",
+    "es": "Es futuro, y «ya» con «llegamos» pide un pasado.",
+    "en": "That is future; “ya” with “llegamos” needs a past."
+   },
+   {
+    "text": "habrá empezado",
+    "es": "Expresa una suposición o un futuro terminado.",
+    "en": "That is a guess or a completed future."
+   }
+  ],
+  "say": [
+   "había empezado"
+  ],
+  "source": "starter"
+ },
+ {
+  "id": "futuro-probabilidad-1",
+  "strand": "grammar",
+  "concept": "futuro-probabilidad",
+  "label": "futuro de probabilidad",
+  "d": 58,
+  "ask": {
+   "es": "¿Qué quiere decir esta frase?",
+   "en": "What is this sentence saying?"
+  },
+  "text": "—¿Dónde está Luis? —Estará en casa.",
+  "gloss": "“Where’s Luis?” “He’s probably at home.”",
+  "optLang": "es",
+  "options": [
+   {
+    "text": "Supongo que está en casa.",
+    "ok": true,
+    "es": "El futuro puede expresar una suposición sobre el presente.",
+    "en": "The future can express a guess about the present."
+   },
+   {
+    "text": "Va a llegar a casa pronto.",
+    "es": "La pregunta es dónde está ahora.",
+    "en": "The question is where he is now."
+   },
+   {
+    "text": "Sé que está en casa.",
+    "es": "Con seguridad se diría «está en casa».",
+    "en": "If sure, you’d say “está en casa”."
+   },
+   {
+    "text": "Debe volver a casa ya.",
+    "es": "No hay obligación en la frase.",
+    "en": "There is no obligation in the sentence."
+   }
+  ],
+  "say": [
+   "estará"
+  ],
+  "source": "starter"
+ },
+ {
+  "id": "subjuntivo-relativo-1",
+  "strand": "grammar",
+  "concept": "subjuntivo-relativo",
+  "label": "subjuntivo en relativas",
+  "d": 63,
+  "ask": {
+   "es": "Completa la frase.",
+   "en": "Complete the sentence."
+  },
+  "text": "Busco a alguien que ___ hablar japonés.",
+  "gloss": "I’m looking for someone who can speak Japanese.",
+  "optLang": "es",
+  "options": [
+   {
+    "text": "sepa",
+    "ok": true,
+    "es": "La persona es desconocida y quizá no existe: subjuntivo.",
+    "en": "The person is unknown and may not exist, so: subjunctive."
+   },
+   {
+    "text": "sabe",
+    "es": "Se usa si ya conoces a la persona: «conozco a alguien que sabe».",
+    "en": "Use it if you know the person: “conozco a alguien que sabe”."
+   },
+   {
+    "text": "sabrá",
+    "es": "El futuro no expresa la condición que buscas.",
+    "en": "The future doesn’t express the requirement."
+   },
+   {
+    "text": "supo",
+    "es": "El pretérito significaría «se enteró».",
+    "en": "The preterite would mean “found out”."
+   }
+  ],
+  "say": [
+   "sepa"
+  ],
+  "source": "starter"
+ },
+ {
+  "id": "llevar-gerundio-1",
+  "strand": "grammar",
+  "concept": "llevar-gerundio",
+  "label": "llevar + gerundio",
+  "d": 53,
+  "ask": {
+   "es": "¿Qué quiere decir esta frase?",
+   "en": "What is this sentence saying?"
+  },
+  "text": "Llevo dos horas esperándote.",
+  "gloss": "I’ve been waiting for you for two hours.",
+  "optLang": "es",
+  "options": [
+   {
+    "text": "Empecé a esperarte hace dos horas.",
+    "ok": true,
+    "es": "«Llevar + tiempo + gerundio»: la acción empezó antes y continúa.",
+    "en": "“Llevar + time + gerund”: it began earlier and still continues."
+   },
+   {
+    "text": "Voy a esperarte dos horas más.",
+    "es": "No habla del futuro.",
+    "en": "It isn’t about the future."
+   },
+   {
+    "text": "Te esperé dos horas y me fui.",
+    "es": "La acción continúa; no ha terminado.",
+    "en": "The action is still going on; it isn’t finished."
+   },
+   {
+    "text": "Te llevo en coche en dos horas.",
+    "es": "Aquí «llevar» no significa transportar.",
+    "en": "“Llevar” doesn’t mean to drive someone here."
+   }
+  ],
+  "say": [
+   "llevo"
+  ],
+  "source": "starter"
+ },
+ {
+  "id": "si-pluscuamperfecto-1",
+  "strand": "grammar",
+  "concept": "si-pluscuamperfecto",
+  "label": "si + pluscuamperfecto de subjuntivo",
+  "d": 68,
+  "ask": {
+   "es": "Completa la frase.",
+   "en": "Complete the sentence."
+  },
+  "text": "Si me lo ___ antes, te habría ayudado.",
+  "gloss": "If you had told me sooner, I would have helped you.",
+  "optLang": "es",
+  "options": [
+   {
+    "text": "hubieras dicho",
+    "ok": true,
+    "es": "Condición imposible en el pasado: si + hubiera + participio.",
+    "en": "Impossible past condition: si + hubiera + participle."
+   },
+   {
+    "text": "habrías dicho",
+    "es": "El condicional va en la otra parte de la frase.",
+    "en": "The conditional goes in the other half."
+   },
+   {
+    "text": "habías dicho",
+    "es": "Sería un hecho real, no una condición imaginaria.",
+    "en": "That would be a real fact, not an imagined condition."
+   },
+   {
+    "text": "hayas dicho",
+    "es": "El perfecto de subjuntivo no sigue a «si».",
+    "en": "The present perfect subjunctive doesn’t follow “si”."
+   }
+  ],
+  "say": [
+   "hubieras"
+  ],
+  "source": "starter"
+ },
+ {
+  "id": "pasiva-refleja-1",
+  "strand": "grammar",
+  "concept": "pasiva-refleja",
+  "label": "pasiva refleja",
+  "d": 54,
+  "ask": {
+   "es": "Completa la frase.",
+   "en": "Complete the sentence."
+  },
+  "text": "En esta tienda ___ libros usados.",
+  "gloss": "Used books are sold in this shop.",
+  "optLang": "es",
+  "options": [
+   {
+    "text": "se venden",
+    "ok": true,
+    "es": "El verbo concuerda con «libros»: plural.",
+    "en": "The verb agrees with “libros”: plural."
+   },
+   {
+    "text": "se vende",
+    "es": "Se oye, pero la norma pide concordancia con «libros».",
+    "en": "You will hear it, but the standard agrees with “libros”."
+   },
+   {
+    "text": "son vendido",
+    "es": "El participio tendría que concordar: «vendidos».",
+    "en": "The participle would have to agree: “vendidos”."
+   },
+   {
+    "text": "es vendiendo",
+    "es": "«Ser» no se combina con el gerundio.",
+    "en": "“Ser” doesn’t combine with the gerund."
+   }
+  ],
+  "say": [
+   "se venden"
+  ],
+  "source": "starter"
+ },
+ {
+  "id": "como-si-1",
+  "strand": "grammar",
+  "concept": "como-si",
+  "label": "como si + subjuntivo",
+  "d": 67,
+  "ask": {
+   "es": "Completa la frase.",
+   "en": "Complete the sentence."
+  },
+  "text": "Me habla como si ___ un niño.",
+  "gloss": "He talks to me as if I were a child.",
+  "optLang": "es",
+  "options": [
+   {
+    "text": "fuera",
+    "ok": true,
+    "es": "«Como si» siempre lleva imperfecto o pluscuamperfecto de subjuntivo.",
+    "en": "“Como si” always takes the imperfect or past perfect subjunctive."
+   },
+   {
+    "text": "soy",
+    "es": "La comparación es irreal; el indicativo no sirve.",
+    "en": "The comparison is unreal, so the indicative doesn’t work."
+   },
+   {
+    "text": "sea",
+    "es": "El tiempo no es posible: nunca presente de subjuntivo aquí.",
+    "en": "Wrong tense: never the present subjunctive here."
+   },
+   {
+    "text": "sería",
+    "es": "El condicional no sigue a «como si».",
+    "en": "The conditional doesn’t follow “como si”."
+   }
+  ],
+  "say": [
+   "fuera"
+  ],
+  "source": "starter"
+ },
+ {
+  "id": "ponerse-volverse-1",
+  "strand": "grammar",
+  "concept": "ponerse-volverse",
+  "label": "verbos de cambio",
+  "d": 65,
+  "ask": {
+   "es": "Completa la frase.",
+   "en": "Complete the sentence."
+  },
+  "text": "Cuando oyó la noticia, ___ pálido.",
+  "gloss": "When he heard the news, he turned pale.",
+  "optLang": "es",
+  "options": [
+   {
+    "text": "se puso",
+    "ok": true,
+    "es": "«Ponerse» expresa un cambio rápido y temporal de aspecto o ánimo.",
+    "en": "“Ponerse” is a quick, temporary change in look or mood."
+   },
+   {
+    "text": "se hizo",
+    "es": "«Hacerse» es un cambio buscado o gradual: «se hizo médico».",
+    "en": "“Hacerse” is a deliberate or gradual change: “se hizo médico”."
+   },
+   {
+    "text": "llegó a ser",
+    "es": "Expresa un logro después de un proceso.",
+    "en": "That expresses an achievement after a process."
+   },
+   {
+    "text": "se convirtió",
+    "es": "Necesita «en»: «se convirtió en».",
+    "en": "It needs “en”: “se convirtió en”."
+   }
+  ],
+  "say": [
+   "se puso"
+  ],
+  "source": "starter"
+ },
+ {
+  "id": "subjuntivo-duda-negacion-1",
+  "strand": "grammar",
+  "concept": "subjuntivo-duda-negacion",
+  "label": "no creer que + subjuntivo",
+  "d": 52,
+  "ask": {
+   "es": "Completa la frase.",
+   "en": "Complete the sentence."
+  },
+  "text": "No creo que ___ razón.",
+  "gloss": "I don’t think they’re right.",
+  "optLang": "es",
+  "options": [
+   {
+    "text": "tengan",
+    "ok": true,
+    "es": "«No creer que» expresa duda y pide el subjuntivo.",
+    "en": "“No creer que” expresses doubt and takes the subjunctive."
+   },
+   {
+    "text": "tienen",
+    "es": "Va con la forma afirmativa: «creo que tienen».",
+    "en": "That goes with the affirmative: “creo que tienen”."
+   },
+   {
+    "text": "tener",
+    "es": "Hay un «que»; el verbo debe conjugarse.",
+    "en": "There is a “que”; the verb must be conjugated."
+   },
+   {
+    "text": "tendrán",
+    "es": "Iría con «creo que», sin negación.",
+    "en": "That would go with “creo que”, without the negation."
+   }
+  ],
+  "say": [
+   "tengan"
+  ],
+  "source": "starter"
+ },
+ {
+  "id": "ser-aburrido-1",
+  "strand": "grammar",
+  "concept": "ser-aburrido",
+  "label": "ser y estar: cambio de sentido",
+  "d": 44,
+  "ask": {
+   "es": "¿Qué quiere decir esta frase?",
+   "en": "What is this sentence saying?"
+  },
+  "text": "Mi primo es muy aburrido.",
+  "gloss": "My cousin is very boring.",
+  "optLang": "en",
+  "options": [
+   {
+    "text": "My cousin is a boring person.",
+    "ok": true,
+    "es": "Con «ser», aburrido describe cómo es la persona.",
+    "en": "With “ser”, “aburrido” describes what the person is like."
+   },
+   {
+    "text": "My cousin is feeling bored now.",
+    "es": "Eso sería «está aburrido».",
+    "en": "That would be “está aburrido”."
+   },
+   {
+    "text": "My cousin bores easily.",
+    "es": "Eso sería «se aburre fácilmente».",
+    "en": "That would be “se aburre fácilmente”."
+   },
+   {
+    "text": "My cousin is very annoyed.",
+    "es": "Molesto o enojado, no aburrido.",
+    "en": "Annoyed is “molesto” or “enojado”."
+   }
+  ],
+  "say": [
+   "aburrido"
+  ],
+  "source": "starter"
+ },
+ {
+  "id": "por-mucho-que-1",
+  "strand": "grammar",
+  "concept": "por-mucho-que",
+  "label": "por mucho que",
+  "d": 74,
+  "ask": {
+   "es": "¿Qué quiere decir esta frase?",
+   "en": "What is this sentence saying?"
+  },
+  "text": "Por mucho que insistas, no voy a cambiar de opinión.",
+  "gloss": "However much you insist, I’m not going to change my mind.",
+  "optLang": "es",
+  "options": [
+   {
+    "text": "Tu insistencia no servirá de nada.",
+    "ok": true,
+    "es": "«Por mucho que + subjuntivo» indica un obstáculo inútil.",
+    "en": "“Por mucho que + subjunctive” marks an obstacle that makes no difference."
+   },
+   {
+    "text": "Tu insistencia me ha convencido.",
+    "es": "Dice lo contrario: «no voy a cambiar».",
+    "en": "It says the opposite: “no voy a cambiar”."
+   },
+   {
+    "text": "Cambiaré si insistes un poco más.",
+    "es": "No hay ninguna condición que funcione.",
+    "en": "No amount of it would work."
+   },
+   {
+    "text": "Insistes porque cambié de opinión.",
+    "es": "La frase no da una causa.",
+    "en": "The sentence doesn’t give a cause."
+   }
+  ],
+  "say": [
+   "insistas"
+  ],
+  "source": "starter"
+ },
+ {
+  "id": "de-haber-1",
+  "strand": "grammar",
+  "concept": "de-haber",
+  "label": "de + infinitivo condicional",
+  "d": 79,
+  "ask": {
+   "es": "Completa la frase.",
+   "en": "Complete the sentence."
+  },
+  "text": "___ sabido que venías, habría hecho más comida.",
+  "gloss": "Had I known you were coming, I would have made more food.",
+  "optLang": "es",
+  "options": [
+   {
+    "text": "De haber",
+    "ok": true,
+    "es": "«De + infinitivo compuesto» equivale a «si hubiera sabido».",
+    "en": "“De + perfect infinitive” equals “si hubiera sabido”."
+   },
+   {
+    "text": "Por haber",
+    "es": "Expresaría una causa: «por haber llegado tarde».",
+    "en": "That would express a cause: “por haber llegado tarde”."
+   },
+   {
+    "text": "Al haber",
+    "es": "Indicaría tiempo o causa, no una condición.",
+    "en": "That would show time or cause, not a condition."
+   },
+   {
+    "text": "Sin haber",
+    "es": "Significaría que no lo sabía y no crea la condición.",
+    "en": "That means “without having” and doesn’t set up the condition."
+   }
+  ],
+  "say": [
+   "de haber"
+  ],
+  "source": "starter"
+ },
+ {
+  "id": "cuyo-1",
+  "strand": "grammar",
+  "concept": "cuyo",
+  "label": "cuyo",
+  "d": 71,
+  "ask": {
+   "es": "Completa la frase.",
+   "en": "Complete the sentence."
+  },
+  "text": "Es un autor ___ novelas se leen en todo el mundo.",
+  "gloss": "He’s an author whose novels are read all over the world.",
+  "optLang": "es",
+  "options": [
+   {
+    "text": "cuyas",
+    "ok": true,
+    "es": "«Cuyo» concuerda con lo poseído: «novelas», femenino plural.",
+    "en": "“Cuyo” agrees with the thing possessed: “novelas”, feminine plural."
+   },
+   {
+    "text": "cuyo",
+    "es": "Concuerda por error con «autor».",
+    "en": "This wrongly agrees with “autor”."
+   },
+   {
+    "text": "que sus",
+    "es": "Es común al hablar, pero la norma pide «cuyas».",
+    "en": "Common in speech, but standard Spanish wants “cuyas”."
+   },
+   {
+    "text": "de quien",
+    "es": "Haría falta otro orden: «de quien se leen novelas».",
+    "en": "It would need a different order: “de quien se leen novelas”."
+   }
+  ],
+  "say": [
+   "cuyas"
+  ],
+  "source": "starter"
+ },
+ {
+  "id": "condicional-periodistico-1",
+  "strand": "grammar",
+  "concept": "condicional-periodistico",
+  "label": "condicional de rumor",
+  "d": 84,
+  "ask": {
+   "es": "¿Qué quiere decir esta frase?",
+   "en": "What is this sentence saying?"
+  },
+  "text": "Según la prensa, el presidente estaría enfermo.",
+  "gloss": "According to the press, the president is reportedly ill.",
+  "optLang": "es",
+  "options": [
+   {
+    "text": "Es un rumor no confirmado.",
+    "ok": true,
+    "es": "En la prensa, el condicional presenta información sin confirmar.",
+    "en": "In the press, the conditional presents unconfirmed information."
+   },
+   {
+    "text": "Es un hecho comprobado.",
+    "es": "Un hecho se escribiría «está enfermo».",
+    "en": "A fact would be written “está enfermo”."
+   },
+   {
+    "text": "Estará enfermo en el futuro.",
+    "es": "No se refiere al futuro.",
+    "en": "It isn’t about the future."
+   },
+   {
+    "text": "Fingió que estaba enfermo.",
+    "es": "Nada indica que mienta.",
+    "en": "Nothing suggests he is lying."
+   }
+  ],
+  "say": [
+   "estaría"
+  ],
+  "source": "starter"
+ },
+ {
+  "id": "dequeismo-1",
+  "strand": "grammar",
+  "concept": "dequeismo",
+  "label": "dequeísmo y queísmo",
+  "d": 88,
+  "ask": {
+   "es": "Completa la frase.",
+   "en": "Complete the sentence."
+  },
+  "text": "Estoy seguro ___ todo saldrá bien.",
+  "gloss": "I’m sure everything will turn out fine.",
+  "optLang": "es",
+  "options": [
+   {
+    "text": "de que",
+    "ok": true,
+    "es": "«Estar seguro de algo» exige la preposición «de».",
+    "en": "“Estar seguro de algo” requires the preposition “de”."
+   },
+   {
+    "text": "que",
+    "es": "Muy común al hablar, pero la norma culta pide «de que».",
+    "en": "Very common in speech, but standard usage wants “de que”."
+   },
+   {
+    "text": "en que",
+    "es": "«Seguro» no lleva «en» en este sentido.",
+    "en": "“Seguro” doesn’t take “en” in this sense."
+   },
+   {
+    "text": "a que",
+    "es": "«¿A que sí?» existe, pero es otra construcción.",
+    "en": "“¿A que sí?” exists, but it is a different construction."
+   }
+  ],
+  "say": [
+   "seguro"
+  ],
+  "source": "starter"
+ },
+ {
+  "id": "subjuntivo-concesivo-sea-1",
+  "strand": "grammar",
+  "concept": "subjuntivo-concesivo-sea",
+  "label": "reduplicación: sea lo que sea",
+  "d": 82,
+  "ask": {
+   "es": "¿Qué quiere decir esta frase?",
+   "en": "What is this sentence saying?"
+  },
+  "text": "Diga lo que diga, no le creas.",
+  "gloss": "Whatever he says, don’t believe him.",
+  "optLang": "es",
+  "options": [
+   {
+    "text": "No le creas en ningún caso.",
+    "ok": true,
+    "es": "La repetición con subjuntivo significa «no importa qué».",
+    "en": "The repeated subjunctive means “no matter what”."
+   },
+   {
+    "text": "Créele solo lo que diga hoy.",
+    "es": "No hay excepción: es siempre.",
+    "en": "There is no exception: it’s always."
+   },
+   {
+    "text": "Dile que ya no le crees.",
+    "es": "El que habla es él, no tú.",
+    "en": "He is the one speaking, not you."
+   },
+   {
+    "text": "No dice nada que sea creíble.",
+    "es": "La frase no juzga lo que ya dijo, sino lo que pueda decir.",
+    "en": "It isn’t judging what he has said, but whatever he may say."
+   }
+  ],
+  "say": [
+   "diga lo que diga"
+  ],
+  "source": "starter"
+ },
+ {
+  "id": "hubiere-registro-1",
+  "strand": "grammar",
+  "concept": "hubiere-registro",
+  "label": "futuro de subjuntivo",
+  "d": 94,
+  "ask": {
+   "es": "¿Qué quiere decir esta frase?",
+   "en": "What is this sentence saying?"
+  },
+  "text": "Quien incumpliere esta norma será sancionado.",
+  "gloss": "Anyone who breaks this rule shall be penalized.",
+  "optLang": "es",
+  "options": [
+   {
+    "text": "Es lenguaje legal formal.",
+    "ok": true,
+    "es": "El futuro de subjuntivo (-re) solo sobrevive en leyes y refranes.",
+    "en": "The future subjunctive (-re) survives only in laws and proverbs."
+   },
+   {
+    "text": "Es español coloquial de hoy.",
+    "es": "Hoy se diría «quien incumpla».",
+    "en": "Today people say “quien incumpla”."
+   },
+   {
+    "text": "Es un error de ortografía.",
+    "es": "Es una forma correcta, aunque muy poco usada.",
+    "en": "It is a correct form, though rarely used."
+   },
+   {
+    "text": "Habla de algo que ya pasó.",
+    "es": "Se refiere a casos posibles, no pasados.",
+    "en": "It refers to possible cases, not past ones."
+   }
+  ],
+  "say": [
+   "incumpliere"
+  ],
+  "source": "starter"
+ },
+ {
+  "id": "comparativo-mejor-1",
+  "strand": "grammar",
+  "concept": "comparativo-mejor",
+  "label": "comparativos",
+  "d": 16,
+  "ask": {
+   "es": "Completa la frase.",
+   "en": "Complete the sentence."
+  },
+  "text": "Mi hermana es ___ alta que yo.",
+  "gloss": "My sister is taller than me.",
+  "optLang": "es",
+  "options": [
+   {
+    "text": "más",
+    "ok": true,
+    "es": "La comparación se forma con «más … que».",
+    "en": "Comparisons use “más … que”."
+   },
+   {
+    "text": "muy",
+    "es": "«Muy alta» no compara; no va con «que».",
+    "en": "“Muy alta” doesn’t compare and doesn’t go with “que”."
+   },
+   {
+    "text": "tan",
+    "es": "«Tan» va con «como»: «tan alta como yo».",
+    "en": "“Tan” goes with “como”: “tan alta como yo”."
+   },
+   {
+    "text": "mucho",
+    "es": "Delante de un adjetivo no se usa «mucho» solo.",
+    "en": "“Mucho” alone doesn’t go before an adjective."
+   }
+  ],
+  "say": [
+   "más"
+  ],
+  "source": "starter"
+ },
+ {
+  "id": "reflexivos-1",
+  "strand": "grammar",
+  "concept": "reflexivos",
+  "label": "verbos reflexivos",
+  "d": 26,
+  "ask": {
+   "es": "Completa la frase.",
+   "en": "Complete the sentence."
+  },
+  "text": "Los niños ___ a las nueve.",
+  "gloss": "The children go to bed at nine.",
+  "optLang": "es",
+  "options": [
+   {
+    "text": "se acuestan",
+    "ok": true,
+    "es": "«Acostarse» es reflexivo: ellos se acuestan.",
+    "en": "“Acostarse” is reflexive: ellos se acuestan."
+   },
+   {
+    "text": "acuestan",
+    "es": "Sin «se», acostarían a otra persona.",
+    "en": "Without “se”, they’d be putting someone else to bed."
+   },
+   {
+    "text": "nos acostamos",
+    "es": "Es para «nosotros».",
+    "en": "That is for “nosotros”."
+   },
+   {
+    "text": "se acostan",
+    "es": "La o cambia a ue: acuestan.",
+    "en": "The o changes to ue: acuestan."
+   }
+  ],
+  "say": [
+   "se acuestan"
+  ],
+  "source": "starter"
+ },
+ {
+  "id": "que-tal-1",
+  "strand": "idiom",
+  "concept": "que-tal",
+  "label": "¿Qué tal?",
+  "d": 5,
+  "ask": {
+   "es": "¿Qué significa «¿Qué tal?» aquí?",
+   "en": "What does “¿Qué tal?” mean here?"
+  },
+  "text": "¡Hola, Marta! **¿Qué tal?**",
+  "gloss": "Hi, Marta! How’s it going?",
+  "optLang": "en",
+  "options": [
+   {
+    "text": "How’s it going?",
+    "ok": true,
+    "es": "Es un saludo informal, como «¿cómo estás?».",
+    "en": "An informal greeting, like “¿cómo estás?”."
+   },
+   {
+    "text": "What is that?",
+    "es": "Eso sería «¿qué es eso?».",
+    "en": "That would be “¿qué es eso?”."
+   },
+   {
+    "text": "How tall are you?",
+    "es": "Eso es «¿cuánto mides?».",
+    "en": "That is “¿cuánto mides?”."
+   },
+   {
+    "text": "What time is it?",
+    "es": "Eso es «¿qué hora es?».",
+    "en": "That is “¿qué hora es?”."
+   }
+  ],
+  "say": [
+   "¿Qué tal?"
+  ],
+  "source": "starter"
+ },
+ {
+  "id": "tener-hambre-1",
+  "strand": "idiom",
+  "concept": "tener-hambre",
+  "label": "tener hambre",
+  "d": 9,
+  "ask": {
+   "es": "¿Qué significa «tener hambre» aquí?",
+   "en": "What does “tener hambre” mean here?"
+  },
+  "text": "¿Comemos ya? **Tengo hambre**.",
+  "gloss": "Shall we eat now? I’m hungry.",
+  "optLang": "en",
+  "options": [
+   {
+    "text": "I’m hungry",
+    "ok": true,
+    "es": "En español el hambre «se tiene»; no se usa «ser» ni «estar».",
+    "en": "In Spanish you “have” hunger; you don’t use “to be”."
+   },
+   {
+    "text": "I’m thirsty",
+    "es": "Eso es «tengo sed».",
+    "en": "That is “tengo sed”."
+   },
+   {
+    "text": "I’m in a hurry",
+    "es": "Eso es «tengo prisa».",
+    "en": "That is “tengo prisa”."
+   },
+   {
+    "text": "I have a ham",
+    "es": "Eso sería «tengo un jamón».",
+    "en": "That would be “tengo un jamón”."
+   }
+  ],
+  "say": [
+   "tener hambre"
+  ],
+  "source": "starter"
+ },
+ {
+  "id": "de-nada-1",
+  "strand": "idiom",
+  "concept": "de-nada",
+  "label": "de nada",
+  "d": 4,
+  "ask": {
+   "es": "¿Qué significa «de nada» aquí?",
+   "en": "What does “de nada” mean here?"
+  },
+  "text": "—Gracias por tu ayuda. —**De nada**.",
+  "gloss": "“Thanks for your help.” “You’re welcome.”",
+  "optLang": "en",
+  "options": [
+   {
+    "text": "You’re welcome",
+    "ok": true,
+    "es": "Es la respuesta habitual a «gracias».",
+    "en": "The usual reply to “gracias”."
+   },
+   {
+    "text": "Nothing else",
+    "es": "Eso sería «nada más».",
+    "en": "That would be “nada más”."
+   },
+   {
+    "text": "No, thanks",
+    "es": "Eso sería «no, gracias».",
+    "en": "That would be “no, gracias”."
+   },
+   {
+    "text": "See you soon",
+    "es": "Eso sería «hasta pronto».",
+    "en": "That would be “hasta pronto”."
+   }
+  ],
+  "say": [
+   "de nada"
+  ],
+  "source": "starter"
+ },
+ {
+  "id": "hace-calor-1",
+  "strand": "idiom",
+  "concept": "hace-calor",
+  "label": "hacer calor",
+  "d": 13,
+  "ask": {
+   "es": "¿Qué significa «hacer calor» aquí?",
+   "en": "What does “hacer calor” mean here?"
+  },
+  "text": "Abre la ventana, que **hace calor**.",
+  "gloss": "Open the window, it’s hot.",
+  "optLang": "en",
+  "options": [
+   {
+    "text": "it’s hot",
+    "ok": true,
+    "es": "El tiempo se describe con «hacer»: hace calor, hace frío.",
+    "en": "Weather is described with “hacer”: hace calor, hace frío."
+   },
+   {
+    "text": "it’s dark",
+    "es": "Eso es «está oscuro».",
+    "en": "That is “está oscuro”."
+   },
+   {
+    "text": "I’m sick",
+    "es": "Eso es «estoy enfermo».",
+    "en": "That is “estoy enfermo”."
+   },
+   {
+    "text": "it’s windy",
+    "es": "Eso es «hace viento».",
+    "en": "That is “hace viento”."
+   }
+  ],
+  "say": [
+   "hacer calor"
+  ],
+  "source": "starter"
+ },
+ {
+  "id": "echar-de-menos-1",
+  "strand": "idiom",
+  "concept": "echar-de-menos",
+  "label": "echar de menos",
+  "d": 33,
+  "ask": {
+   "es": "¿Qué significa «echar de menos» aquí?",
+   "en": "What does “echar de menos” mean here?"
+  },
+  "text": "Vivo lejos y **echo de menos** a mi familia.",
+  "gloss": "I live far away and I miss my family.",
+  "optLang": "en",
+  "options": [
+   {
+    "text": "I miss",
+    "ok": true,
+    "es": "Echar de menos es sentir la ausencia de alguien. En América es común «extrañar».",
+    "en": "It is to feel someone’s absence. In Latin America “extrañar” is common."
+   },
+   {
+    "text": "I blame",
+    "es": "Eso es «echar la culpa».",
+    "en": "That is “echar la culpa”."
+   },
+   {
+    "text": "I visit",
+    "es": "Eso es «visitar»; pero vive lejos.",
+    "en": "That is “visitar”, but this person lives far away."
+   },
+   {
+    "text": "I need less",
+    "es": "«Menos» no se lee aquí palabra por palabra.",
+    "en": "“Menos” isn’t read word by word here."
+   }
+  ],
+  "say": [
+   "echar de menos"
+  ],
+  "source": "starter"
+ },
+ {
+  "id": "tener-ganas-1",
+  "strand": "idiom",
+  "concept": "tener-ganas",
+  "label": "tener ganas de",
+  "d": 25,
+  "ask": {
+   "es": "¿Qué significa «tener ganas de» aquí?",
+   "en": "What does “tener ganas de” mean here?"
+  },
+  "text": "No **tengo ganas de** salir esta noche.",
+  "gloss": "I don’t feel like going out tonight.",
+  "optLang": "en",
+  "options": [
+   {
+    "text": "feel like",
+    "ok": true,
+    "es": "«Tener ganas de + infinitivo» es querer hacer algo.",
+    "en": "“Tener ganas de + infinitive” is to feel like doing something."
+   },
+   {
+    "text": "have time to",
+    "es": "Eso es «tener tiempo de».",
+    "en": "That is “tener tiempo de”."
+   },
+   {
+    "text": "get to win by",
+    "es": "«Ganar» es otra palabra.",
+    "en": "“Ganar”, to win, is another word."
+   },
+   {
+    "text": "have money for",
+    "es": "Eso es «tener dinero para».",
+    "en": "That is “tener dinero para”."
+   }
+  ],
+  "say": [
+   "tener ganas de"
+  ],
+  "source": "starter"
+ },
+ {
+  "id": "dar-igual-1",
+  "strand": "idiom",
+  "concept": "dar-igual",
+  "label": "dar igual",
+  "d": 38,
+  "ask": {
+   "es": "¿Qué significa «dar igual» aquí?",
+   "en": "What does “dar igual” mean here?"
+  },
+  "text": "—¿Pizza o tacos? —**Me da igual**.",
+  "gloss": "“Pizza or tacos?” “I don’t mind either way.”",
+  "optLang": "en",
+  "options": [
+   {
+    "text": "I don’t mind either way",
+    "ok": true,
+    "es": "Algo que «me da igual» no me importa.",
+    "en": "If something “me da igual”, it makes no difference to me."
+   },
+   {
+    "text": "Give me the same one",
+    "es": "Eso sería «dame lo mismo».",
+    "en": "That would be “dame lo mismo”."
+   },
+   {
+    "text": "I want half of each",
+    "es": "Eso sería «mitad y mitad».",
+    "en": "That would be “mitad y mitad”."
+   },
+   {
+    "text": "I don’t like either",
+    "es": "Eso sería «no me gusta ninguno».",
+    "en": "That would be “no me gusta ninguno”."
+   }
+  ],
+  "say": [
+   "dar igual"
+  ],
+  "source": "starter"
+ },
+ {
+  "id": "meter-la-pata-1",
+  "strand": "idiom",
+  "concept": "meter-la-pata",
+  "label": "meter la pata",
+  "d": 42,
+  "ask": {
+   "es": "¿Qué significa «meter la pata» aquí?",
+   "en": "What does “meter la pata” mean here?"
+  },
+  "text": "**Metí la pata** cuando pregunté por su exesposa.",
+  "gloss": "I put my foot in it when I asked about his ex-wife.",
+  "optLang": "en",
+  "options": [
+   {
+    "text": "I made a blunder",
+    "ok": true,
+    "es": "Meter la pata es decir o hacer algo inoportuno.",
+    "en": "It is to say or do something tactless or wrong."
+   },
+   {
+    "text": "I got very angry",
+    "es": "Eso es «me enojé».",
+    "en": "That is “me enojé”."
+   },
+   {
+    "text": "I hurt my foot",
+    "es": "La pata no es literal aquí.",
+    "en": "The “pata”, a paw or foot, isn’t literal here."
+   },
+   {
+    "text": "I kept my distance",
+    "es": "Eso es «guardé distancia».",
+    "en": "That is “guardé distancia”."
+   }
+  ],
+  "say": [
+   "meter la pata"
+  ],
+  "source": "starter"
+ },
+ {
+  "id": "costar-un-ojo-1",
+  "strand": "idiom",
+  "concept": "costar-un-ojo",
+  "label": "costar un ojo de la cara",
+  "d": 35,
+  "ask": {
+   "es": "¿Qué significa «costar un ojo de la cara» aquí?",
+   "en": "What does “costar un ojo de la cara” mean here?"
+  },
+  "text": "Ese reloj **costó un ojo de la cara**.",
+  "gloss": "That watch cost an arm and a leg.",
+  "optLang": "en",
+  "options": [
+   {
+    "text": "was very expensive",
+    "ok": true,
+    "es": "En inglés el precio es «un brazo y una pierna»; en español, un ojo.",
+    "en": "English pays “an arm and a leg”; Spanish pays an eye."
+   },
+   {
+    "text": "caused an injury",
+    "es": "No se habla de una herida real.",
+    "en": "It isn’t about a real injury."
+   },
+   {
+    "text": "was worth seeing",
+    "es": "Eso sería «valía la pena verlo».",
+    "en": "That would be “valía la pena verlo”."
+   },
+   {
+    "text": "looked very ugly",
+    "es": "Habla del precio, no del aspecto.",
+    "en": "It is about price, not looks."
+   }
+  ],
+  "say": [
+   "costar un ojo de la cara"
+  ],
+  "source": "starter"
+ },
+ {
+  "id": "de-vez-en-cuando-1",
+  "strand": "idiom",
+  "concept": "de-vez-en-cuando",
+  "label": "de vez en cuando",
+  "d": 30,
+  "ask": {
+   "es": "¿Qué significa «de vez en cuando» aquí?",
+   "en": "What does “de vez en cuando” mean here?"
+  },
+  "text": "Como carne solo **de vez en cuando**.",
+  "gloss": "I only eat meat once in a while.",
+  "optLang": "en",
+  "options": [
+   {
+    "text": "once in a while",
+    "ok": true,
+    "es": "Significa «algunas veces, no a menudo».",
+    "en": "It means sometimes, not often."
+   },
+   {
+    "text": "at the same time",
+    "es": "Eso es «a la vez».",
+    "en": "That is “a la vez”."
+   },
+   {
+    "text": "once and for all",
+    "es": "Eso es «de una vez por todas».",
+    "en": "That is “de una vez por todas”."
+   },
+   {
+    "text": "when I feel sick",
+    "es": "«Vez» habla de frecuencia, no de salud.",
+    "en": "“Vez” is about frequency, not health."
+   }
+  ],
+  "say": [
+   "de vez en cuando"
+  ],
+  "source": "starter"
+ },
+ {
+  "id": "valer-la-pena-1",
+  "strand": "idiom",
+  "concept": "valer-la-pena",
+  "label": "valer la pena",
+  "d": 36,
+  "ask": {
+   "es": "¿Qué significa «valer la pena» aquí?",
+   "en": "What does “valer la pena” mean here?"
+  },
+  "text": "El viaje es largo, pero **vale la pena**.",
+  "gloss": "The trip is long, but it’s worth it.",
+  "optLang": "en",
+  "options": [
+   {
+    "text": "it’s worth it",
+    "ok": true,
+    "es": "Lo que vale la pena merece el esfuerzo.",
+    "en": "Something that “vale la pena” deserves the effort."
+   },
+   {
+    "text": "it’s a shame",
+    "es": "Eso es «es una pena» o «qué pena».",
+    "en": "That is “es una pena” or “qué pena”."
+   },
+   {
+    "text": "it’s expensive",
+    "es": "«Valer» puede ser «costar», pero no en esta expresión.",
+    "en": "“Valer” can mean to cost, but not in this phrase."
+   },
+   {
+    "text": "it’s painful",
+    "es": "Aquí «pena» no es dolor.",
+    "en": "“Pena” isn’t pain here."
+   }
+  ],
+  "say": [
+   "valer la pena"
+  ],
+  "source": "starter"
+ },
+ {
+  "id": "chido-padre-1",
+  "strand": "idiom",
+  "concept": "chido-padre",
+  "label": "chido (México)",
+  "d": 44,
+  "ask": {
+   "es": "¿Qué significa «chido (México)» aquí?",
+   "en": "What does “chido (México)” mean here?"
+  },
+  "text": "¡Qué **chido** está tu coche! (México)",
+  "gloss": "Your car is so cool!",
+  "optLang": "en",
+  "options": [
+   {
+    "text": "cool",
+    "ok": true,
+    "es": "En México, «chido» y «padre» expresan que algo gusta mucho.",
+    "en": "In Mexico, “chido” and “padre” say you like something a lot."
+   },
+   {
+    "text": "noisy",
+    "es": "Eso es «ruidoso».",
+    "en": "That is “ruidoso”."
+   },
+   {
+    "text": "old",
+    "es": "Eso es «viejo».",
+    "en": "That is “viejo”."
+   },
+   {
+    "text": "small",
+    "es": "Eso es «chico» o «pequeño».",
+    "en": "That is “chico” or “pequeño”."
+   }
+  ],
+  "say": [
+   "chido"
+  ],
+  "source": "starter"
+ },
+ {
+  "id": "ahorita-1",
+  "strand": "idiom",
+  "concept": "ahorita",
+  "label": "ahorita (México)",
+  "d": 47,
+  "ask": {
+   "es": "¿Qué significa «ahorita (México)» aquí?",
+   "en": "What does “ahorita (México)” mean here?"
+  },
+  "text": "—¿Ya lavaste los platos? —**Ahorita** los lavo. (México)",
+  "gloss": "“Did you wash the dishes?” “I’ll get to them in a bit.” (Mexico)",
+  "optLang": "es",
+  "options": [
+   {
+    "text": "pronto, sin hora fija",
+    "ok": true,
+    "es": "En México «ahorita» puede ser en un minuto, en horas o nunca.",
+    "en": "In Mexico “ahorita” can be in a minute, in hours, or never."
+   },
+   {
+    "text": "ya terminé de lavarlos",
+    "es": "La acción todavía no ha pasado.",
+    "en": "The action hasn’t happened yet."
+   },
+   {
+    "text": "exactamente a la hora",
+    "es": "Ahorita es muy poco exacto.",
+    "en": "“Ahorita” is not at all exact."
+   },
+   {
+    "text": "nunca voy a lavarlos",
+    "es": "Puede acabar así, pero la persona promete hacerlo.",
+    "en": "It may end that way, but the person is promising to do it."
+   }
+  ],
+  "say": [
+   "ahorita"
+  ],
+  "source": "starter"
+ },
+ {
+  "id": "tomar-el-pelo-1",
+  "strand": "idiom",
+  "concept": "tomar-el-pelo",
+  "label": "tomar el pelo",
+  "d": 48,
+  "ask": {
+   "es": "¿Qué significa «tomar el pelo» aquí?",
+   "en": "What does “tomar el pelo” mean here?"
+  },
+  "text": "¿En serio, o me estás **tomando el pelo**?",
+  "gloss": "Seriously, or are you pulling my leg?",
+  "optLang": "es",
+  "options": [
+   {
+    "text": "haciendo una broma",
+    "ok": true,
+    "es": "Tomar el pelo a alguien es burlarse con una broma.",
+    "en": "It is to tease or trick someone as a joke."
+   },
+   {
+    "text": "cortando el cabello",
+    "es": "Eso es literal; la expresión no habla de cabello.",
+    "en": "That is literal; the phrase isn’t about hair."
+   },
+   {
+    "text": "pidiendo un favor",
+    "es": "Pedir ayuda es otra cosa.",
+    "en": "Asking for help is something else."
+   },
+   {
+    "text": "contando un secreto",
+    "es": "Un secreto es verdad; aquí se duda de que lo sea.",
+    "en": "A secret is true; here the speaker doubts it."
+   }
+  ],
+  "say": [
+   "tomar el pelo"
+  ],
+  "source": "starter"
+ },
+ {
+  "id": "estar-en-las-nubes-1",
+  "strand": "idiom",
+  "concept": "estar-en-las-nubes",
+  "label": "estar en las nubes",
+  "d": 40,
+  "ask": {
+   "es": "¿Qué significa «estar en las nubes» aquí?",
+   "en": "What does “estar en las nubes” mean here?"
+  },
+  "text": "No oyó la pregunta porque **estaba en las nubes**.",
+  "gloss": "He didn’t hear the question because he was daydreaming.",
+  "optLang": "en",
+  "options": [
+   {
+    "text": "was daydreaming",
+    "ok": true,
+    "es": "Quien está en las nubes está distraído.",
+    "en": "Someone “in the clouds” is distracted."
+   },
+   {
+    "text": "was overjoyed",
+    "es": "El inglés «on cloud nine» engaña; eso es «estar feliz».",
+    "en": "English “on cloud nine” misleads you; this is about distraction."
+   },
+   {
+    "text": "was on a plane",
+    "es": "La frase no es literal.",
+    "en": "The phrase isn’t literal."
+   },
+   {
+    "text": "was half asleep",
+    "es": "Se parece, pero está despierto y pensando en otra cosa.",
+    "en": "Close, but the person is awake, thinking of something else."
+   }
+  ],
+  "say": [
+   "estar en las nubes"
+  ],
+  "source": "starter"
+ },
+ {
+  "id": "no-tener-pelos-1",
+  "strand": "idiom",
+  "concept": "no-tener-pelos",
+  "label": "no tener pelos en la lengua",
+  "d": 55,
+  "ask": {
+   "es": "¿Qué significa «no tener pelos en la lengua» aquí?",
+   "en": "What does “no tener pelos en la lengua” mean here?"
+  },
+  "text": "Mi abuela **no tiene pelos en la lengua**.",
+  "gloss": "My grandmother doesn’t mince her words.",
+  "optLang": "es",
+  "options": [
+   {
+    "text": "dice lo que piensa",
+    "ok": true,
+    "es": "Es hablar con franqueza, sin filtro.",
+    "en": "It is to speak frankly, without a filter."
+   },
+   {
+    "text": "habla muy poco",
+    "es": "Al contrario: habla sin problemas.",
+    "en": "On the contrary, she speaks freely."
+   },
+   {
+    "text": "miente con facilidad",
+    "es": "La expresión habla de sinceridad.",
+    "en": "The phrase is about honesty."
+   },
+   {
+    "text": "habla varios idiomas",
+    "es": "«Lengua» aquí es la parte del cuerpo.",
+    "en": "“Lengua” here is the tongue, not a language."
+   }
+  ],
+  "say": [
+   "no tener pelos en la lengua"
+  ],
+  "source": "starter"
+ },
+ {
+  "id": "ponerse-las-pilas-1",
+  "strand": "idiom",
+  "concept": "ponerse-las-pilas",
+  "label": "ponerse las pilas",
+  "d": 50,
+  "ask": {
+   "es": "¿Qué significa «ponerse las pilas» aquí?",
+   "en": "What does “ponerse las pilas” mean here?"
+  },
+  "text": "Si quieres aprobar, tienes que **ponerte las pilas**.",
+  "gloss": "If you want to pass, you have to get your act together.",
+  "optLang": "es",
+  "options": [
+   {
+    "text": "esforzarte más",
+    "ok": true,
+    "es": "Ponerse las pilas es empezar a actuar con energía.",
+    "en": "Literally “put your batteries in”: get going and make an effort."
+   },
+   {
+    "text": "descansar más",
+    "es": "Es lo contrario: pide más actividad.",
+    "en": "The opposite: it calls for more activity."
+   },
+   {
+    "text": "cambiar de curso",
+    "es": "No habla de cambiar, sino de trabajar.",
+    "en": "It isn’t about switching but about working."
+   },
+   {
+    "text": "pagar por ayuda",
+    "es": "Las pilas dan energía; no son dinero.",
+    "en": "The batteries stand for energy, not money."
+   }
+  ],
+  "say": [
+   "ponerse las pilas"
+  ],
+  "source": "starter"
+ },
+ {
+  "id": "hacerse-bolas-1",
+  "strand": "idiom",
+  "concept": "hacerse-bolas",
+  "label": "hacerse bolas (México)",
+  "d": 60,
+  "ask": {
+   "es": "¿Qué significa «hacerse bolas (México)» aquí?",
+   "en": "What does “hacerse bolas (México)” mean here?"
+  },
+  "text": "Con tantas instrucciones **me hice bolas**. (México)",
+  "gloss": "With so many instructions I got mixed up. (Mexico)",
+  "optLang": "es",
+  "options": [
+   {
+    "text": "me confundí",
+    "ok": true,
+    "es": "En México, hacerse bolas es enredarse o confundirse.",
+    "en": "In Mexico it means to get tangled up or confused."
+   },
+   {
+    "text": "me enojé",
+    "es": "El enojo sería «me enojé» o «me encabroné», que es vulgar.",
+    "en": "Anger would be “me enojé”."
+   },
+   {
+    "text": "me aburrí",
+    "es": "No habla de aburrimiento.",
+    "en": "It isn’t about boredom."
+   },
+   {
+    "text": "me apuré",
+    "es": "Ir rápido es otra cosa.",
+    "en": "To hurry is something else."
+   }
+  ],
+  "say": [
+   "hacerse bolas"
+  ],
+  "source": "starter"
+ },
+ {
+  "id": "mala-leche-1",
+  "strand": "idiom",
+  "concept": "mala-leche",
+  "label": "tener mala leche",
+  "d": 70,
+  "ask": {
+   "es": "¿Qué significa «tener mala leche» aquí?",
+   "en": "What does “tener mala leche” mean here?"
+  },
+  "text": "Lo dijo con **mala leche**. (sobre todo en España)",
+  "gloss": "He said it out of spite. (mostly Spain)",
+  "optLang": "es",
+  "options": [
+   {
+    "text": "con mala intención",
+    "ok": true,
+    "es": "Aquí «mala leche» es mala intención. También puede ser mal humor.",
+    "en": "Here it is ill intent. It can also mean a bad temper."
+   },
+   {
+    "text": "con la boca llena",
+    "es": "No es literal: no hay leche.",
+    "en": "Not literal: there is no milk."
+   },
+   {
+    "text": "con poca seguridad",
+    "es": "La duda se expresa de otra manera.",
+    "en": "Lack of confidence is expressed another way."
+   },
+   {
+    "text": "con voz muy baja",
+    "es": "No describe el volumen.",
+    "en": "It doesn’t describe volume."
+   }
+  ],
+  "say": [
+   "tener mala leche"
+  ],
+  "source": "starter"
+ },
+ {
+  "id": "a-lo-hecho-1",
+  "strand": "idiom",
+  "concept": "a-lo-hecho",
+  "label": "a lo hecho, pecho",
+  "d": 66,
+  "ask": {
+   "es": "¿Cuándo se dice este refrán?",
+   "en": "When do people say this proverb?"
+  },
+  "text": "**A lo hecho, pecho.**",
+  "gloss": "What’s done is done; face it.",
+  "optLang": "es",
+  "options": [
+   {
+    "text": "Al aceptar lo que hiciste",
+    "ok": true,
+    "es": "Invita a asumir con valor las consecuencias.",
+    "en": "It urges you to face the consequences bravely."
+   },
+   {
+    "text": "Al felicitar por un logro",
+    "es": "«Lo hecho» suele ser un error, no un éxito.",
+    "en": "“Lo hecho” is usually a mistake, not a success."
+   },
+   {
+    "text": "Al empezar un proyecto",
+    "es": "Habla de algo ya terminado.",
+    "en": "It is about something already done."
+   },
+   {
+    "text": "Al recomendar ejercicio",
+    "es": "«Pecho» representa el valor, no el gimnasio.",
+    "en": "“Pecho”, chest, stands for courage, not the gym."
+   }
+  ],
+  "say": [
+   "a lo hecho, pecho"
+  ],
+  "source": "starter"
+ },
+ {
+  "id": "camaron-1",
+  "strand": "idiom",
+  "concept": "camaron",
+  "label": "camarón que se duerme…",
+  "d": 62,
+  "ask": {
+   "es": "¿Qué enseña este refrán?",
+   "en": "What does this proverb teach?"
+  },
+  "text": "**Camarón que se duerme, se lo lleva la corriente.**",
+  "gloss": "You snooze, you lose. (The shrimp that falls asleep is swept away by the current.)",
+  "optLang": "es",
+  "options": [
+   {
+    "text": "Hay que estar atento",
+    "ok": true,
+    "es": "Si te descuidas, pierdes la oportunidad o el control.",
+    "en": "If you aren’t alert, you lose your chance or your footing."
+   },
+   {
+    "text": "Hay que dormir bien",
+    "es": "El que duerme pierde; no es un consejo de salud.",
+    "en": "The one asleep loses out; it isn’t health advice."
+   },
+   {
+    "text": "Hay que seguir a otros",
+    "es": "La corriente es el peligro, no la guía.",
+    "en": "The current is the danger, not the guide."
+   },
+   {
+    "text": "Hay que comer pescado",
+    "es": "El camarón es solo una imagen.",
+    "en": "The shrimp is only an image."
+   }
+  ],
+  "say": [
+   "camarón"
+  ],
+  "source": "starter"
+ },
+ {
+  "id": "ir-al-grano-1",
+  "strand": "idiom",
+  "concept": "ir-al-grano",
+  "label": "ir al grano",
+  "d": 58,
+  "ask": {
+   "es": "¿Qué significa «ir al grano» aquí?",
+   "en": "What does “ir al grano” mean here?"
+  },
+  "text": "No tengo mucho tiempo, así que **voy al grano**.",
+  "gloss": "I don’t have much time, so I’ll get to the point.",
+  "optLang": "es",
+  "options": [
+   {
+    "text": "digo lo importante",
+    "ok": true,
+    "es": "Ir al grano es hablar de lo esencial sin rodeos.",
+    "en": "It is to get straight to the essential part."
+   },
+   {
+    "text": "salgo de compras",
+    "es": "El grano no es comida aquí.",
+    "en": "The “grano”, grain, isn’t food here."
+   },
+   {
+    "text": "como algo rápido",
+    "es": "Habla de una conversación, no de comer.",
+    "en": "It is about a conversation, not eating."
+   },
+   {
+    "text": "cancelo la charla",
+    "es": "Va a hablar, pero sin perder tiempo.",
+    "en": "They will talk, just without wasting time."
+   }
+  ],
+  "say": [
+   "ir al grano"
+  ],
+  "source": "starter"
+ },
+ {
+  "id": "dar-en-el-clavo-1",
+  "strand": "idiom",
+  "concept": "dar-en-el-clavo",
+  "label": "dar en el clavo",
+  "d": 53,
+  "ask": {
+   "es": "¿Qué significa «dar en el clavo» aquí?",
+   "en": "What does “dar en el clavo” mean here?"
+  },
+  "text": "Con ese comentario **diste en el clavo**.",
+  "gloss": "With that comment you hit the nail on the head.",
+  "optLang": "es",
+  "options": [
+   {
+    "text": "acertaste",
+    "ok": true,
+    "es": "Dar en el clavo es acertar por completo. Es casi igual en inglés.",
+    "en": "It is to get it exactly right. English has nearly the same image."
+   },
+   {
+    "text": "molestaste",
+    "es": "El comentario fue exacto, no ofensivo.",
+    "en": "The comment was accurate, not offensive."
+   },
+   {
+    "text": "mentiste",
+    "es": "Al contrario: dijo la verdad.",
+    "en": "On the contrary, it was true."
+   },
+   {
+    "text": "exageraste",
+    "es": "Exagerar es ir más allá de la verdad.",
+    "en": "To exaggerate is to go beyond the truth."
+   }
+  ],
+  "say": [
+   "dar en el clavo"
+  ],
+  "source": "starter"
+ },
+ {
+  "id": "no-dar-pie-con-bola-1",
+  "strand": "idiom",
+  "concept": "no-dar-pie-con-bola",
+  "label": "no dar pie con bola",
+  "d": 76,
+  "ask": {
+   "es": "¿Qué significa «no dar pie con bola» aquí?",
+   "en": "What does “no dar pie con bola” mean here?"
+  },
+  "text": "Llevo toda la semana sin **dar pie con bola**.",
+  "gloss": "I’ve been getting everything wrong all week.",
+  "optLang": "es",
+  "options": [
+   {
+    "text": "hacer nada bien",
+    "ok": true,
+    "es": "No dar pie con bola es fallar una y otra vez.",
+    "en": "It is to get things wrong again and again."
+   },
+   {
+    "text": "jugar al fútbol",
+    "es": "La imagen viene del juego, pero el sentido es general.",
+    "en": "The image comes from the game, but the meaning is general."
+   },
+   {
+    "text": "salir de la casa",
+    "es": "No habla de estar encerrado.",
+    "en": "It isn’t about being stuck indoors."
+   },
+   {
+    "text": "dormir ni un rato",
+    "es": "La falta de sueño puede ser la causa, no el significado.",
+    "en": "Lack of sleep may be the cause, not the meaning."
+   }
+  ],
+  "say": [
+   "no dar pie con bola"
+  ],
+  "source": "starter"
+ },
+ {
+  "id": "irse-por-las-ramas-1",
+  "strand": "idiom",
+  "concept": "irse-por-las-ramas",
+  "label": "irse por las ramas",
+  "d": 68,
+  "ask": {
+   "es": "¿Qué significa «irse por las ramas» aquí?",
+   "en": "What does “irse por las ramas” mean here?"
+  },
+  "text": "Contesta la pregunta y no **te vayas por las ramas**.",
+  "gloss": "Answer the question and don’t beat around the bush.",
+  "optLang": "es",
+  "options": [
+   {
+    "text": "hables de otras cosas",
+    "ok": true,
+    "es": "Irse por las ramas es dejar el tema principal.",
+    "en": "It is to wander away from the main point."
+   },
+   {
+    "text": "subas a los árboles",
+    "es": "Las ramas son una imagen: el tronco es el tema.",
+    "en": "The branches are an image: the trunk is the topic."
+   },
+   {
+    "text": "levantes tanto la voz",
+    "es": "El problema es el tema, no el volumen.",
+    "en": "The problem is the topic, not the volume."
+   },
+   {
+    "text": "copies a los demás",
+    "es": "No habla de copiar.",
+    "en": "It isn’t about copying."
+   }
+  ],
+  "say": [
+   "irse por las ramas"
+  ],
+  "source": "starter"
+ },
+ {
+  "id": "hacer-la-vista-gorda-1",
+  "strand": "idiom",
+  "concept": "hacer-la-vista-gorda",
+  "label": "hacer la vista gorda",
+  "d": 72,
+  "ask": {
+   "es": "¿Qué significa «hacer la vista gorda» aquí?",
+   "en": "What does “hacer la vista gorda” mean here?"
+  },
+  "text": "El guardia **hizo la vista gorda** y nos dejó pasar.",
+  "gloss": "The guard turned a blind eye and let us through.",
+  "optLang": "es",
+  "options": [
+   {
+    "text": "fingió no ver",
+    "ok": true,
+    "es": "Es fingir que no se ve una falta.",
+    "en": "It is to pretend not to notice a breach."
+   },
+   {
+    "text": "miró con lupa",
+    "es": "Sería lo contrario: revisar con cuidado.",
+    "en": "That is the opposite: to check closely."
+   },
+   {
+    "text": "pidió dinero",
+    "es": "Un soborno es posible, pero la frase no lo dice.",
+    "en": "A bribe is possible, but the phrase doesn’t say so."
+   },
+   {
+    "text": "se equivocó",
+    "es": "Fue a propósito, no por error.",
+    "en": "It was on purpose, not a mistake."
+   }
+  ],
+  "say": [
+   "hacer la vista gorda"
+  ],
+  "source": "starter"
+ },
+ {
+  "id": "ni-fu-ni-fa-1",
+  "strand": "idiom",
+  "concept": "ni-fu-ni-fa",
+  "label": "ni fu ni fa",
+  "d": 64,
+  "ask": {
+   "es": "¿Qué significa «ni fu ni fa» aquí?",
+   "en": "What does “ni fu ni fa” mean here?"
+  },
+  "text": "—¿Te gustó la película? —**Ni fu ni fa**.",
+  "gloss": "“Did you like the film?” “Meh, so-so.”",
+  "optLang": "es",
+  "options": [
+   {
+    "text": "Regular, me dejó igual",
+    "ok": true,
+    "es": "Expresa indiferencia: ni bien ni mal.",
+    "en": "It expresses indifference: neither good nor bad."
+   },
+   {
+    "text": "Fue la mejor del año",
+    "es": "Eso sería entusiasmo.",
+    "en": "That would be enthusiasm."
+   },
+   {
+    "text": "No la entendí muy bien",
+    "es": "No habla de comprensión.",
+    "en": "It isn’t about understanding."
+   },
+   {
+    "text": "Todavía no la he visto",
+    "es": "Si opina, es que ya la vio.",
+    "en": "If they’re giving an opinion, they’ve seen it."
+   }
+  ],
+  "say": [
+   "ni fu ni fa"
+  ],
+  "source": "starter"
+ },
+ {
+  "id": "buscarle-tres-pies-1",
+  "strand": "idiom",
+  "concept": "buscarle-tres-pies",
+  "label": "buscarle tres pies al gato",
+  "d": 80,
+  "ask": {
+   "es": "¿Qué significa «buscarle tres pies al gato» aquí?",
+   "en": "What does “buscarle tres pies al gato” mean here?"
+  },
+  "text": "La explicación es sencilla; no **le busques tres pies al gato**.",
+  "gloss": "The explanation is simple; don’t overcomplicate it.",
+  "optLang": "es",
+  "options": [
+   {
+    "text": "compliques sin motivo",
+    "ok": true,
+    "es": "Es buscar problemas o razones donde no los hay.",
+    "en": "It is to look for problems or reasons where there are none."
+   },
+   {
+    "text": "repitas lo mismo",
+    "es": "No se trata de repetir.",
+    "en": "It isn’t about repeating."
+   },
+   {
+    "text": "escondas la verdad",
+    "es": "No habla de mentir.",
+    "en": "It isn’t about lying."
+   },
+   {
+    "text": "cuides tanto al gato",
+    "es": "El gato es solo parte de la imagen.",
+    "en": "The cat is just part of the image."
+   }
+  ],
+  "say": [
+   "tres pies al gato"
+  ],
+  "source": "starter"
+ },
+ {
+  "id": "de-tal-palo-1",
+  "strand": "idiom",
+  "concept": "de-tal-palo",
+  "label": "de tal palo, tal astilla",
+  "d": 57,
+  "ask": {
+   "es": "¿Cuándo se dice este refrán?",
+   "en": "When do people say this proverb?"
+  },
+  "text": "**De tal palo, tal astilla.**",
+  "gloss": "Like father, like son. (From such a stick, such a splinter.)",
+  "optLang": "es",
+  "options": [
+   {
+    "text": "Un hijo se parece a sus padres",
+    "ok": true,
+    "es": "La astilla es un trozo del mismo palo.",
+    "en": "The splinter is a piece of the same stick."
+   },
+   {
+    "text": "Una pelea termina muy mal",
+    "es": "El palo no es un arma aquí.",
+    "en": "The stick isn’t a weapon here."
+   },
+   {
+    "text": "Un trabajo sale mal hecho",
+    "es": "No juzga la calidad de un trabajo.",
+    "en": "It doesn’t judge the quality of work."
+   },
+   {
+    "text": "Una persona cambia de vida",
+    "es": "Habla de semejanza, no de cambio.",
+    "en": "It is about likeness, not change."
+   }
+  ],
+  "say": [
+   "astilla"
+  ],
+  "source": "starter"
+ },
+ {
+  "id": "andar-con-pies-de-plomo-1",
+  "strand": "idiom",
+  "concept": "andar-con-pies-de-plomo",
+  "label": "andar con pies de plomo",
+  "d": 78,
+  "ask": {
+   "es": "¿Qué significa «andar con pies de plomo» aquí?",
+   "en": "What does “andar con pies de plomo” mean here?"
+  },
+  "text": "En este asunto hay que **andar con pies de plomo**.",
+  "gloss": "We have to tread very carefully in this matter.",
+  "optLang": "es",
+  "options": [
+   {
+    "text": "actuar con cautela",
+    "ok": true,
+    "es": "El plomo pesa: cada paso se da despacio y con cuidado.",
+    "en": "Lead is heavy: every step is slow and careful."
+   },
+   {
+    "text": "actuar con fuerza",
+    "es": "El peso no representa fuerza, sino cuidado.",
+    "en": "The weight stands for care, not force."
+   },
+   {
+    "text": "terminar deprisa",
+    "es": "Es lo contrario: hay que ir despacio.",
+    "en": "The opposite: you must go slowly."
+   },
+   {
+    "text": "pedir permiso",
+    "es": "Puede ser prudente, pero no es el significado.",
+    "en": "It may be wise, but it isn’t the meaning."
+   }
+  ],
+  "say": [
+   "andar con pies de plomo"
+  ],
+  "source": "starter"
+ },
+ {
+  "id": "ser-pan-comido-1",
+  "strand": "idiom",
+  "concept": "ser-pan-comido",
+  "label": "ser pan comido",
+  "d": 45,
+  "ask": {
+   "es": "¿Qué significa «ser pan comido» aquí?",
+   "en": "What does “ser pan comido” mean here?"
+  },
+  "text": "El examen fue **pan comido**.",
+  "gloss": "The exam was a piece of cake.",
+  "optLang": "en",
+  "options": [
+   {
+    "text": "very easy",
+    "ok": true,
+    "es": "En español lo fácil es pan; en inglés, pastel.",
+    "en": "In Spanish an easy thing is bread; in English, cake."
+   },
+   {
+    "text": "very boring",
+    "es": "El aburrimiento no tiene que ver con el pan.",
+    "en": "Boredom has nothing to do with the bread."
+   },
+   {
+    "text": "too short",
+    "es": "No habla de la duración.",
+    "en": "It isn’t about length."
+   },
+   {
+    "text": "cancelled",
+    "es": "El examen sí ocurrió.",
+    "en": "The exam did take place."
+   }
+  ],
+  "say": [
+   "ser pan comido"
+  ],
+  "source": "starter"
+ },
+ {
+  "id": "a-buenas-horas-1",
+  "strand": "idiom",
+  "concept": "a-buenas-horas",
+  "label": "a buenas horas, mangas verdes",
+  "d": 85,
+  "ask": {
+   "es": "¿Qué significa «a buenas horas, mangas verdes» aquí?",
+   "en": "What does “a buenas horas, mangas verdes” mean here?"
+  },
+  "text": "¿Ahora me traes el paraguas? ¡**A buenas horas, mangas verdes**! (España)",
+  "gloss": "Now you bring me the umbrella? A fat lot of good that does! (Spain)",
+  "optLang": "es",
+  "options": [
+   {
+    "text": "La ayuda llega tarde",
+    "ok": true,
+    "es": "Se dice con ironía cuando algo llega cuando ya no sirve.",
+    "en": "Said ironically when something arrives too late to be useful."
+   },
+   {
+    "text": "Gracias por ser puntual",
+    "es": "«Buenas horas» es irónico.",
+    "en": "“Buenas horas” is ironic."
+   },
+   {
+    "text": "Me gusta ese color",
+    "es": "Las mangas verdes eran de una antigua policía.",
+    "en": "The green sleeves belonged to an old police force."
+   },
+   {
+    "text": "Todavía no llueve",
+    "es": "El que habla ya no necesita el paraguas.",
+    "en": "The speaker no longer needs the umbrella."
+   }
+  ],
+  "say": [
+   "a buenas horas"
+  ],
+  "source": "starter"
+ },
+ {
+  "id": "no-hay-moros-1",
+  "strand": "idiom",
+  "concept": "no-hay-moros",
+  "label": "no hay moros en la costa",
+  "d": 74,
+  "ask": {
+   "es": "¿Qué significa «no hay moros en la costa» aquí?",
+   "en": "What does “no hay moros en la costa” mean here?"
+  },
+  "text": "Puedes salir: **no hay moros en la costa**.",
+  "gloss": "You can come out: the coast is clear.",
+  "optLang": "es",
+  "options": [
+   {
+    "text": "no hay nadie vigilando",
+    "ok": true,
+    "es": "Significa que no hay peligro. Es una frase histórica que hoy a algunos les resulta ofensiva.",
+    "en": "It means there is no danger. It is a historical phrase that some now find offensive."
+   },
+   {
+    "text": "no queda sitio en la playa",
+    "es": "«Costa» no es la playa de vacaciones.",
+    "en": "“Costa” isn’t the holiday beach."
+   },
+   {
+    "text": "no hace falta pagar nada",
+    "es": "«Costa» no es «costo».",
+    "en": "“Costa”, coast, isn’t “costo”, cost."
+   },
+   {
+    "text": "no va a llover por ahora",
+    "es": "No habla del tiempo.",
+    "en": "It isn’t about the weather."
+   }
+  ],
+  "say": [
+   "no hay moros en la costa"
+  ],
+  "source": "starter"
+ },
+ {
+  "id": "la-neta-1",
+  "strand": "idiom",
+  "concept": "la-neta",
+  "label": "la neta (México)",
+  "d": 56,
+  "ask": {
+   "es": "¿Qué significa «la neta (México)» aquí?",
+   "en": "What does “la neta (México)” mean here?"
+  },
+  "text": "**La neta**, no me gustó la fiesta. (México)",
+  "gloss": "Honestly, I didn’t like the party. (Mexico)",
+  "optLang": "es",
+  "options": [
+   {
+    "text": "la verdad",
+    "ok": true,
+    "es": "En México «la neta» presenta una opinión sincera.",
+    "en": "In Mexico “la neta” introduces an honest opinion."
+   },
+   {
+    "text": "la gente",
+    "es": "Habla de sinceridad, no de personas.",
+    "en": "It is about honesty, not people."
+   },
+   {
+    "text": "por suerte",
+    "es": "La suerte no entra aquí.",
+    "en": "Luck has nothing to do with it."
+   },
+   {
+    "text": "al final",
+    "es": "No indica tiempo.",
+    "en": "It doesn’t show time."
+   }
+  ],
+  "say": [
+   "la neta"
+  ],
+  "source": "starter"
+ },
+ {
+  "id": "dar-la-lata-1",
+  "strand": "idiom",
+  "concept": "dar-la-lata",
+  "label": "dar la lata",
+  "d": 61,
+  "ask": {
+   "es": "¿Qué significa «dar la lata» aquí?",
+   "en": "What does “dar la lata” mean here?"
+  },
+  "text": "Los niños no dejan de **dar la lata**.",
+  "gloss": "The kids won’t stop being a nuisance.",
+  "optLang": "es",
+  "options": [
+   {
+    "text": "molestar",
+    "ok": true,
+    "es": "Dar la lata es molestar con insistencia.",
+    "en": "It is to pester or be a nuisance."
+   },
+   {
+    "text": "ayudar",
+    "es": "Es lo contrario de una ayuda.",
+    "en": "The opposite of helping."
+   },
+   {
+    "text": "cantar",
+    "es": "No es un sonido concreto.",
+    "en": "It isn’t a specific sound."
+   },
+   {
+    "text": "reciclar",
+    "es": "La lata, un envase, no es literal.",
+    "en": "The “lata”, a can, isn’t literal."
+   }
+  ],
+  "say": [
+   "dar la lata"
+  ],
+  "source": "starter"
+ },
+ {
+  "id": "estar-hasta-las-narices-1",
+  "strand": "idiom",
+  "concept": "estar-hasta-las-narices",
+  "label": "estar harto: hasta las narices",
+  "d": 63,
+  "ask": {
+   "es": "¿Qué significa «estar harto: hasta las narices» aquí?",
+   "en": "What does “estar harto: hasta las narices” mean here?"
+  },
+  "text": "**Estoy hasta las narices** de tanto tráfico.",
+  "gloss": "I’m fed up with all this traffic.",
+  "optLang": "es",
+  "options": [
+   {
+    "text": "No aguanto más",
+    "ok": true,
+    "es": "Expresa que uno está harto. Es informal.",
+    "en": "It says you’re fed up. It is informal."
+   },
+   {
+    "text": "Tengo un resfriado",
+    "es": "La nariz no es literal.",
+    "en": "The nose isn’t literal."
+   },
+   {
+    "text": "Vivo muy cerca",
+    "es": "No habla de distancia.",
+    "en": "It isn’t about distance."
+   },
+   {
+    "text": "Ya me acostumbré",
+    "es": "Acostumbrarse sería aceptarlo.",
+    "en": "Getting used to it would mean accepting it."
+   }
+  ],
+  "say": [
+   "hasta las narices"
+  ],
+  "source": "starter"
+ }
+]
